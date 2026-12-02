@@ -15,6 +15,18 @@ The following questions should be answered from the live docket and operative ag
 - [ ] Has the court entered any sale order?
 - [ ] Has any transaction closed?
 
+## December 2 sworn examination and discovery
+
+- [ ] Confirm whether the Docket 273 Rule 30(b)(6) examination took place at noon ET on 2 December or was rescheduled again.
+- [ ] Identify the company's designated witness(es) and obtain the transcript or any filed excerpts, subject to sealing and confidentiality rules.
+- [ ] What did the company say about minors' data, consent, deletion requests, data vendors, model training, model memorisation, and the data included in each buyer's asset package?
+- [ ] Obtain the debtor's written replies to sale objections scheduled for 2 December and distinguish its representations from independent findings.
+
+## Consumer privacy ombudsman
+
+- [ ] Verify whether the sealed report due by 30 November was filed. Do not infer non-filing from the absence of a public copy.
+- [ ] Determine whether any public redacted report or court summary exists.
+
 ## Consumer privacy ombudsman
 
 - [ ] Obtain Docket 181 and Docket 182 in full.

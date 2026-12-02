@@ -188,3 +188,10 @@ An amended Rule 30(b)(6) deposition notice, filed 1 December as Docket 273, sche
 The notice establishes the intended questions and schedule, not the company's testimony. Whether the examination occurred, who testified, what was said, and whether a transcript is public remain unverified. Secondary analysis: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); docket access through [Stretto](https://cases.stretto.com/chartech/).
 
 The same reporting calculates that the consumer privacy ombudsman's sealed report was due by 30 November after the sale hearing moved to 7 December. This research has not verified the report's filing or contents. Its potential sealed status means absence of a public copy is not proof of non-filing. The debtor's written replies to sale objections were also scheduled for 2 December; the actual filings must be obtained before summarising the debtor's positions.
+
+
+## Clarification: ombudsman report deadline after hearing reschedule
+
+The sale hearing was moved from 3–4 December to 7–8 December 2026. The ombudsman's report deadline under the November 17 order is no later than seven days before the hearing. On the revised 7 December start date, the corresponding deadline is **30 November 2026** (not 26 November, which applied to a 3 December hearing). Secondary reporting dated 1 December confirms this calculation. The report is to be filed under seal initially; a public redacted version is subject to the court's process. This research has not verified the sealed filing or any public redacted report. Do not infer non-filing from the absence of a public copy.
+
+Source: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); see also [PPC Land's ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/).

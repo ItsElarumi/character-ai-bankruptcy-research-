@@ -42,3 +42,13 @@ This is a dated research snapshot, not a live docket feed or complete PACER revi
 ## Update protocol
 
 When adding a later event, include the docket number, filing/entry date, document title, direct link, and status. Distinguish the date a document was filed from the date an event occurred. Record whether a document is filed, proposed, signed, entered, sealed, or redacted.
+
+
+## 2 December 2026 update
+
+- **30 November — Docket 265:** Specialist docket trackers report an order designating Smirks and Pangs as additional stalking-horse purchaser and granting bid protections. This does not approve the ultimate sale or establish auction victory; underlying order PDF not independently retrieved in this update.
+- **1 December — Docket 274:** Tracker lists a sealed discovery-dispute letter from the Official Committee of Unsecured Creditors with six exhibits; substance unknown.
+- **1 December — auction:** Scheduled for 10:00 a.m. ET. No results or cancellation notice appeared in the docket tracker snapshot reviewed on 2 December; occurrence and result remain unverified.
+- **2 December — Docket 273:** States' Rule 30(b)(6) examination scheduled for noon ET. No testimony or transcript verified.
+- **2 December — debtor replies:** Replies supporting sale reported due 11:59 p.m. ET under proposed schedule; actual filing not verified.
+- **7–8 December:** Sale hearing scheduled for 9:30 a.m. ET following Docket 269 notice.

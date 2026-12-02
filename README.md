@@ -52,3 +52,8 @@ Submit a correction or source suggestion through a GitHub issue or pull request.
 ### 2 December docket status
 
 Specialist docket trackers report that Docket 265 approved Smirks and Pangs as an additional stalking-horse purchaser with bid protections. That is not a final sale approval or proof it won the 1 December auction. The auction result, the scheduled states' deposition testimony, the sealed discovery dispute at Docket 274, and the debtor's 2 December replies remain unverified in the material reviewed. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) for the evidence distinctions and source links.
+
+
+### Docket update — 2 December
+
+The docket index now lists Docket 280, a Character Technologies letter responding to the creditors' committee's sealed discovery-dispute letter, and Docket 281, an individual response to the proposed sale notice. Neither is the debtor's reply to the states' sale objections. Docket 265's title confirms authorisation to designate Smirks and Pangs as additional stalking-horse purchaser, but the auction result and final sale remain unverified. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).

@@ -47,3 +47,8 @@ This project is independent and is not affiliated with Character.AI, Character T
 ## Contributing
 
 Submit a correction or source suggestion through a GitHub issue or pull request. Include the exact claim, a direct source, the relevant docket number and page, and the date checked. See [CORRECTIONS.md](CORRECTIONS.md).
+
+
+### 2 December docket status
+
+Specialist docket trackers report that Docket 265 approved Smirks and Pangs as an additional stalking-horse purchaser with bid protections. That is not a final sale approval or proof it won the 1 December auction. The auction result, the scheduled states' deposition testimony, the sealed discovery dispute at Docket 274, and the debtor's 2 December replies remain unverified in the material reviewed. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) for the evidence distinctions and source links.

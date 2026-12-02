@@ -140,3 +140,21 @@ North Carolina's Attorney General said on 30 November that the states' objection
 The debtor's 30 November notice (Docket 269, as reported by specialist trackers) moved the sale hearing to 7–8 December 2026 at 9:30 a.m. ET. The 1 December auction date remained in the schedule. Replies supporting the sale were due 2 December at 11:59 p.m. ET under the proposed schedule reported by specialist sources; obtain the actual filing before summarising the debtor's positions.
 
 Sources checked 2 December 2026: [ElevenFlo case docket tracker](https://elevenflo.com/cases/character-technologies-inc-20283); [ElevenFlo analysis of Docket 265 and the asset package](https://elevenflo.com/cases/character-technologies-inc-20283/analysis); [DataPacts case tracker](https://datapacts.com/cases/character-ai/); [PPC Land report on Docket 273](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); [North Carolina Department of Justice, 30 November 2026](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/).
+
+
+## Docket update — 2 December 2026 (entries 280–283)
+
+The latest docket index now lists entries through Docket 283. The following distinctions are important:
+
+- **Docket 265 (30 November):** The docket entry is expressly titled “Order (I) Authorizing the Debtor to Designate Smirks and Pangs Acquisition LLC, as Additional Stalking Horse Purchaser and (II) Granting Related Relief.” This confirms court authorisation of the additional stalking-horse designation and related relief. It does not approve the ultimate sale, establish that Smirks and Pangs won the 1 December auction, or establish closing.
+- **Docket 274 (1 December):** The Official Committee of Unsecured Creditors filed a sealed letter regarding a discovery dispute, with six exhibits. The public docket does not disclose the dispute's substance.
+- **Docket 280 (2 December):** Character Technologies filed a letter to Judge Brendan L. Shannon responding to the committee's 1 December discovery-dispute letter (Docket 274), with one exhibit. The docket description does not disclose the response's substance or any ruling. Do not characterise this as the debtor's reply to the states' sale objections.
+- **Docket 281 (2 December):** Ana Carolina Hernandez-Rodriguez filed a “Response to Notice of Proposed Sale of Property Free and Clear of Liens.” This is an individual response, not a debtor reply or a court ruling.
+- **Dockets 282–283 (2 December):** Routine orders approving pro hac vice admission and the committee's counsel retention; these do not determine the sale.
+- **Auction:** No notice identifying winning bidder(s), and no cancellation notice, appears in the docket entries reviewed through Docket 283. The 1 December auction was scheduled for 10:00 a.m. ET if required under the bidding procedures. Whether it occurred, was cancelled/adjourned, or resulted in a winning bid remains unverified.
+- **Debtor replies:** The sale-process schedule reported by DataPacts lists replies in support of the sale due 2 December at 11:59 p.m. ET. As of the docket snapshot reviewed, no such reply was identified. This is a deadline, not evidence of a filing; check again after it passes.
+- **States' deposition:** Docket 273 scheduled the states' Rule 30(b)(6) deposition for 2 December at noon ET. The docket entries reviewed do not provide testimony or a transcript. Do not infer the deposition occurred or infer answers from the notice.
+
+The docket index is a secondary interface to the case docket; Stretto is the claims agent's case website and PACER/ECF is the court's filing system. The Stretto site could not be opened through the web viewer during this check. The source citations below link to the docket index and the independent status tracker. The exact Docket 265 entry title is visible in the docket listing, but the underlying PDF was not downloaded in this update.
+
+Sources checked 2 December 2026: [ElevenFlo docket entries](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [DataPacts case status and schedule](https://datapacts.com/cases/character-ai/); [Character Technologies' original transaction notice and Stretto reference](https://blog.character.ai/chapter-11-update-and-transaction-notice/).

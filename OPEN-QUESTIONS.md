@@ -6,23 +6,32 @@ The following questions should be answered from the live docket and operative ag
 
 ## Immediate priorities: auction and sale hearing
 
-- [ ] Obtain and read the complete Docket 265 order and its incorporated terms.
+- [ ] Obtain and read the complete signed Docket 265 order and incorporated terms.
 - [ ] Obtain and read Docket 269 and its attached revised sale-process schedule.
-- [ ] Did the 1 December auction actually take place, or was it cancelled/adjourned?
-- [ ] Has an auction-results notice been filed after the latest docket entries reviewed?
+- [ ] Did the 1 December auction take place, or was it cancelled/adjourned?
+- [ ] Has an auction-results notice or winning-bidder notice been filed?
 - [ ] Who, if anyone, was selected for each asset category?
-- [ ] What is the status of the 7–8 December sale hearing?
+- [ ] What is the status and outcome of the 7–8 December sale hearing?
 - [ ] Has the court entered any sale order?
 - [ ] Has any transaction closed?
 
+## Consumer privacy ombudsman
+
+- [ ] Obtain Docket 181 and Docket 182 in full.
+- [ ] Confirm whether the ombudsman's report was filed under seal by the deadline tied to the rescheduled sale hearing.
+- [ ] Is there a public redacted report, summary, testimony, or recommendation?
+- [ ] What did the ombudsman say about the debtor's privacy policy and promises to users?
+- [ ] What privacy losses or gains, consumer costs or benefits, and mitigation alternatives were identified?
+- [ ] Did the court consider the report, and what findings or conditions followed?
+
 ## Objections and oversight
 
-- [ ] Obtain and read the complete Docket 219 coalition objection, including all exhibits.
-- [ ] Identify the relief requested by the states and the specific data categories they address.
-- [ ] Obtain and read any responses to Docket 219 and any hearing transcript or ruling.
-- [ ] Obtain Docket 216 and other state or regulator objections; distinguish each filing and its arguments.
-- [ ] Obtain Docket 181 and Docket 182 concerning appointment of the consumer privacy ombudsman.
-- [ ] Locate any report, recommendation, testimony, or filing by the consumer privacy ombudsman.
+- [ ] Read the complete Docket 219 coalition objection and all exhibits.
+- [ ] Identify the precise relief requested and the data categories the states seek to exclude or protect.
+- [ ] Obtain the debtor's response to Docket 219 and any joinders, hearing transcript, or ruling.
+- [ ] Obtain and read Docket 232, the U.S. Trustee's objection to the sale motion, and any response or ruling.
+- [ ] Obtain Dockets 202, 234, 254 and other relevant filings; distinguish each party's arguments.
+- [ ] Identify whether any state or federal regulator filed a separate objection or notice.
 
 ## Disney transaction
 
@@ -30,27 +39,28 @@ The following questions should be answered from the live docket and operative ag
 - [ ] Identify exactly which assets and rights are included in the Disney Target Assets.
 - [ ] Review the Transition Services Agreement.
 - [ ] Review the Exclusivity and Prepayment Agreement.
-- [ ] Compare the proposed sale order with the final entered order, if any.
-- [ ] Identify any changes made after objections or court hearings.
+- [ ] Compare the proposed Disney sale order with any final entered order.
+- [ ] Identify changes made after objections or court hearings.
 
 ## Other assets and bidders
 
 - [ ] Obtain the executed Smirks and Pangs agreement and all schedules.
 - [ ] Verify the precise asset scope, consideration, assumed liabilities, cure costs, termination payment, and conditions.
-- [ ] Determine whether any competing qualified bids were received by the deadline.
+- [ ] Verify the reported ownership link to Octave Fund I, LLC against Docket 234.
+- [ ] Determine whether competing qualified bids were received by the deadline.
 - [ ] Distinguish opening bids, qualified bids, auction outcomes, final consideration, and closing.
 - [ ] Identify any other bidders or asset groups from filed notices.
 
 ## Privacy and data
 
-- [ ] Are personal data or chat histories included in any proposed asset transfer?
+- [ ] Are personal data or chat histories included in each proposed or final asset transfer?
 - [ ] Which exact data categories are included or excluded in each operative agreement?
 - [ ] Are datasets anonymised, aggregated, or segregated?
 - [ ] What restrictions govern purpose, retention, deletion, security, and onward transfer?
 - [ ] What safeguards apply to information relating to children?
 - [ ] Who is the relevant controller after any transaction?
-- [ ] What user notices and privacy rights processes will apply?
-- [ ] What information is provided specifically to UK users?
+- [ ] What user notices and privacy-rights processes will apply?
+- [ ] What information and safeguards apply specifically to UK users?
 
 ## Publication checklist
 

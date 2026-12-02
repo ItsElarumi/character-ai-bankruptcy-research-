@@ -150,6 +150,20 @@ The 5 November 2026 notice describes a Chapter 11 sale process involving Disney 
 
 For users, the most important unresolved issue is transparency about any personal information included in a proposed transaction and the safeguards that would apply after transfer. The report should be updated only when those points can be supported by primary records.
 
+
+## 10. Later objections and privacy oversight (2 December 2026 update)
+
+Subsequent filings materially develop the privacy questions raised by the original notice:
+
+- A coalition of 41 states and the District of Columbia filed Docket 219 on 20 November 2026, objecting to the proposed additional stalking-horse sale. The states allege that the proposed transaction could include extensive user information, including chat histories and sensitive records. These are the objectors' allegations and legal arguments, not judicial findings. The full filing is linked in [SOURCES.md](SOURCES.md).
+- The court directed appointment of a consumer privacy ombudsman in Docket 181; the U.S. Trustee appointed Lucy L. Thomson in Docket 182. The ombudsman's statutory role includes informing the court about the debtor's privacy policy, potential consumer privacy losses or gains, costs and benefits, and possible mitigating alternatives. The contents and public status of any report remain to be verified.
+- The U.S. Trustee filed Docket 232 on 24 November, asking the court to deny the sale motion. The Trustee's arguments concerning the Disney arrangements must be attributed to the Trustee unless and until the court makes findings.
+- Docket-index reporting identifies Docket 265 as an order authorising Smirks and Pangs Acquisition LLC as an additional stalking-horse purchaser. This is not proof that it won an auction or completed a purchase.
+- Docket-index reporting identifies Docket 269 as moving the sale hearing to 7–8 December 2026 at 9:30 a.m. Eastern.
+
+As of the 2 December 2026 research snapshot, the material reviewed does not establish whether the 1 December auction occurred, who won any asset group, whether a final sale order was entered, or whether any transaction closed. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) and [PRIVACY-OBJECTIONS.md](PRIVACY-OBJECTIONS.md).
+
+
 ---
 
 See [SOURCES.md](SOURCES.md) for the source register, [TIMELINE.md](TIMELINE.md) for the dated procedural chronology, and [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) for the verification queue.

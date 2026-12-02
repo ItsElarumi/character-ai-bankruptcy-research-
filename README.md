@@ -9,7 +9,8 @@ Independent, evidence-led public-interest research into Character Technologies, 
 ## Start here
 
 - [Full research report](REPORT.md)
-- [Post-auction status update](POST-AUCTION-UPDATE.md)
+- [Post-auction and privacy update](POST-AUCTION-UPDATE.md)
+- [Privacy and regulatory objections](PRIVACY-OBJECTIONS.md)
 - [Chronology](TIMELINE.md)
 - [Sources and primary records](SOURCES.md)
 - [Research methodology](METHODOLOGY.md)
@@ -18,20 +19,21 @@ Independent, evidence-led public-interest research into Character Technologies, 
 
 ## Current procedural snapshot
 
-As checked on 2 December 2026, the docket-index material reviewed records an order entered on 30 November (Docket 265) authorising Smirks and Pangs Acquisition LLC as an additional stalking-horse purchaser for assets other than the Disney Target Assets. The sale hearing was rescheduled to 7–8 December 2026 (Docket 269). A coalition of 41 states and the District of Columbia filed an objection to the additional stalking-horse sale (Docket 219). The materials reviewed do not show an auction-results notice or final sale order. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) for the evidence limits and docket references.
+As checked on 2 December 2026, docket-index reporting identifies a 30 November order (Docket 265) authorising Smirks and Pangs Acquisition LLC as an additional stalking-horse purchaser for assets other than the Disney Target Assets. The sale hearing was rescheduled to 7–8 December 2026 (Docket 269). A coalition of 41 states and the District of Columbia filed an objection to the additional stalking-horse sale (Docket 219). The U.S. Trustee separately objected to the Disney sale motion (Docket 232). A consumer privacy ombudsman was appointed under Dockets 181–182.
 
-**Important:** the scheduled 1 December auction date has passed. That does not, by itself, prove that an auction took place or identify a winner. Do not describe either proposed stalking-horse purchaser as the final winning bidder without a filed result or operative court order.
+The 1 December auction date has passed. The materials reviewed for this snapshot do not establish whether the auction occurred or identify a winning bidder, final sale order, or closing. Do not describe either stalking-horse purchaser as the final winner without a filed result or operative court order.
 
 ## Scope
 
-This project examines the proposed Disney transaction for defined “Disney Target Assets”, the wider Chapter 11 sale process, possible implications for Character.AI users, and privacy and data-protection questions.
+This project examines the proposed Disney transaction for defined “Disney Target Assets”, the wider Chapter 11 sale process, the proposed transfer of consumer-platform assets and information, objections by public authorities, and privacy and data-protection questions affecting users, including users in the UK.
 
 ## Research standards
 
 - Primary court records and signed orders take precedence over reporting.
-- Distinguish proposed agreements, stalking-horse bids, auction outcomes, sale approval, and closing.
-- Attribute allegations to the party making them; do not present them as judicial findings.
-- Do not infer the contents of a dataset from a headline or a bidder description.
+- Distinguish proposed agreements, stalking-horse designations, auction outcomes, sale approval, and closing.
+- Attribute allegations and legal arguments to the party making them; do not present them as judicial findings.
+- Do not infer that every user's data is included in a proposed transfer.
+- Distinguish the existence of an ombudsman appointment from the contents or conclusions of any report.
 - Do not publish private conversations, account identifiers, or personal information.
 
 This project is independent and is not affiliated with Character.AI, Character Technologies, Disney, the bankruptcy court, Stretto, or any regulator. It is not legal advice.

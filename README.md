@@ -29,7 +29,7 @@ This project examines the proposed Disney transaction for defined “Disney Targ
 
 ## 2 December privacy discovery
 
-Docket 273 schedules a Rule 30(b)(6) examination of Character Technologies by 35 states and the District of Columbia for 2 December at noon ET. Its 15 topics include minors' information, consent and deletion, vendors, data in each buyer's asset package, and whether models can reveal personal information. The notice establishes planned questions, not the company's answers. The ombudsman's sealed report was reportedly due by 30 November, but its filing and contents have not been verified.
+Docket 273 schedules a Rule 30(b)(6) examination of Character Technologies by 35 states and the District of Columbia for 2 December at noon ET. Its 15 topics include minors' information, consent and deletion, vendors, data in each buyer's asset package, and whether models can reveal personal information. The notice establishes planned questions, not the company's answers. With the sale hearing moved to 7 December, the ombudsman's report deadline calculates to 30 November. The report is initially sealed; filing and any public redacted version remain unverified. The 1 December auction result is also unverified.
 
 See [Post-auction and privacy update](POST-AUCTION-UPDATE.md) and [Privacy and regulatory objections](PRIVACY-OBJECTIONS.md).
 

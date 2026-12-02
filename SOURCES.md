@@ -83,3 +83,10 @@ Do not treat a media headline as a court finding. Do not treat a proposed order 
 ## Source maintenance
 
 For every new document, add its title, docket number, filing or entry date, direct PDF or docket URL, page(s) supporting the claim, status (filed, proposed, signed, entered, sealed, or redacted), and date accessed. If a link becomes unavailable, preserve its title and docket metadata and identify an official archive or court source. Never silently replace a primary source with a secondary summary.
+
+
+## December 2, 2026 discovery update
+
+18. **Amended Notice of Rule 30(b)(6) Deposition of Character Technologies, Inc., Docket 273 (filed 1 December 2026).** Locate through the [Stretto case portal](https://cases.stretto.com/chartech/). It supersedes Docket 199 and changes the date/time to 2 December 2026 at noon ET. It lists 15 matters for examination. The notice proves the planned scope and schedule, not what was said in testimony. Secondary document analysis: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/).
+
+19. **Consumer privacy ombudsman's report deadline.** The 17 November order reportedly requires a sealed report no later than seven days before a hearing on a sale of personal information. With the sale hearing moved to 7 December, secondary reporting calculates 30 November as the deadline. The actual filing and contents have not been verified; check Stretto, noting that the report may be sealed.

@@ -36,3 +36,12 @@ Open a GitHub issue or pull request and include:
 6. the date the source was checked.
 
 Material corrections should be dated here. Do not silently rewrite a historical status statement.
+
+
+## 2 December 2026 — clarification of ombudsman report deadline and auction status
+
+- Corrected the date calculation: the sale hearing moved to 7 December, so the report due no later than seven days before the hearing calculates to 30 November 2026. The earlier 26 November calculation applied to the original 3 December hearing date.
+- Clarified that the report is initially filed under seal; lack of a public copy does not establish non-filing. Neither the sealed filing nor a public redacted version has been verified in this research.
+- Clarified that the 1 December auction was scheduled, but the reviewed evidence does not establish its outcome, cancellation or adjournment.
+- Clarified that Docket 273 is a deposition notice for 2 December, not proof of completed testimony. The company's written replies were due that day under the proposed schedule; obtain the filing before describing its arguments.
+- Sources: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); [PPC Land, ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/).

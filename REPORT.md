@@ -179,3 +179,12 @@ The debtor's notice at Docket 269, filed 30 November, rescheduled the sale heari
 Accordingly, this report does not identify Disney or Smirks and Pangs as the winning bidder, does not claim the auction definitely took place, and does not claim that either transaction closed. The status is provisional pending review of the actual docket documents and any later filings. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) for the detailed update and verification queue.
 
 **Source limitation:** the later procedural update relies in part on secondary docket indexes to identify filings. The complete text of every later docket document has not been independently reviewed. The actual signed order, notice, agreements, objections, responses, and any hearing transcript should be obtained before making detailed claims about their terms or legal effect.
+
+
+## 11. December 2 discovery: sworn examination of Character Technologies
+
+An amended Rule 30(b)(6) deposition notice, filed 1 December as Docket 273, schedules the company's examination by the NAAG Client States (35 states and the District of Columbia) for 2 December 2026 at noon Eastern. It supersedes Docket 199 and says only the date and time changed. Its 15 topics cover personal information including minors' data, privacy policies, consent and deletion, age verification, training data, databases, vendors, the contents of each proposed buyer's asset package, Disney's license exclusions, and whether models sold to Smirks and Pangs can reveal personal information or have such information removed before transfer.
+
+The notice establishes the intended questions and schedule, not the company's testimony. Whether the examination occurred, who testified, what was said, and whether a transcript is public remain unverified. Secondary analysis: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); docket access through [Stretto](https://cases.stretto.com/chartech/).
+
+The same reporting calculates that the consumer privacy ombudsman's sealed report was due by 30 November after the sale hearing moved to 7 December. This research has not verified the report's filing or contents. Its potential sealed status means absence of a public copy is not proof of non-filing. The debtor's written replies to sale objections were also scheduled for 2 December; the actual filings must be obtained before summarising the debtor's positions.

@@ -195,3 +195,30 @@ The same reporting calculates that the consumer privacy ombudsman's sealed repor
 The sale hearing was moved from 3–4 December to 7–8 December 2026. The ombudsman's report deadline under the November 17 order is no later than seven days before the hearing. On the revised 7 December start date, the corresponding deadline is **30 November 2026** (not 26 November, which applied to a 3 December hearing). Secondary reporting dated 1 December confirms this calculation. The report is to be filed under seal initially; a public redacted version is subject to the court's process. This research has not verified the sealed filing or any public redacted report. Do not infer non-filing from the absence of a public copy.
 
 Source: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); see also [PPC Land's ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/).
+
+
+## 2 December 2026 docket-status update
+
+### Docket 265: Smirks and Pangs stalking-horse designation
+
+Two specialist docket trackers report that an order signed/entered on 30 November 2026 at Docket 265 designated Smirks and Pangs Acquisition LLC as the additional stalking-horse purchaser for the non-Disney asset package and granted bid protections, including a reported $350,000 termination payment. This is an approval of its opening-bidder status and bid protections, **not** approval of the ultimate sale, a finding that it won the 1 December auction, or authorisation to close. The underlying Docket 265 PDF has not been independently retrieved in this research update; treat the details as secondary-source reporting pending direct docket verification.
+
+### Auction status
+
+The auction was scheduled for 1 December 2026 at 10:00 a.m. ET, if required under the bidding procedures. As of the docket tracker snapshot read on 2 December, no auction-results notice or cancellation notice was listed. This does not prove the auction did not occur: the debtor's notice was to be filed as soon as practicable after conclusion. The winning bidder(s), whether an auction took place, and whether any auction was adjourned remain unverified.
+
+### Docket 274 and discovery
+
+A specialist docket tracker lists Docket 274, filed 1 December, as a sealed letter concerning a discovery dispute filed by the Official Committee of Unsecured Creditors, with six exhibits. The public docket description does not reveal the substance of the dispute. Do not infer that it concerns the states' Rule 30(b)(6) deposition without seeing the sealed filing or a public order describing it.
+
+### States' deposition and user-data scope
+
+Docket 273 schedules the 35-state-and-DC Rule 30(b)(6) examination for 2 December at noon ET. The notice covers user data, minors, data used for model training, data included in the Disney and Smirks and Pangs asset packages, model memorisation/reproduction risks, and possible removal of personal information from models and datasets. The notice proves the examination was scheduled, not that it took place or what testimony was given. No transcript or verified testimony has been located in the material reviewed.
+
+North Carolina's Attorney General said on 30 November that the states' objection concerns a proposed sale involving chat histories from more than 21 million U.S. accounts, including more than 2.1 million accounts registered to children. These are figures and characterisations asserted by the Attorney General; this project has not independently audited the underlying account data. The states' objection remains an advocacy filing, not a judicial finding.
+
+### Sale schedule
+
+The debtor's 30 November notice (Docket 269, as reported by specialist trackers) moved the sale hearing to 7–8 December 2026 at 9:30 a.m. ET. The 1 December auction date remained in the schedule. Replies supporting the sale were due 2 December at 11:59 p.m. ET under the proposed schedule reported by specialist sources; obtain the actual filing before summarising the debtor's positions.
+
+Sources checked 2 December 2026: [ElevenFlo case docket tracker](https://elevenflo.com/cases/character-technologies-inc-20283); [ElevenFlo analysis of Docket 265 and the asset package](https://elevenflo.com/cases/character-technologies-inc-20283/analysis); [DataPacts case tracker](https://datapacts.com/cases/character-ai/); [PPC Land report on Docket 273](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); [North Carolina Department of Justice, 30 November 2026](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/).

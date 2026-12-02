@@ -54,3 +54,12 @@ Material corrections should be dated here. Do not silently rewrite a historical 
 - Docket 274 is listed as a sealed discovery-dispute letter from the creditors' committee. Its subject is unknown; no inference is made that it concerns the states' deposition.
 - North Carolina's AG publicly asserted that the proposed data sale implicates chat histories from over 21 million U.S. accounts, including over 2.1 million child-registered accounts. These are attributed AG claims, not independently audited figures or judicial findings.
 - Sources: [ElevenFlo](https://elevenflo.com/cases/character-technologies-inc-20283), [DataPacts](https://datapacts.com/cases/character-ai/), [North Carolina DOJ](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/).
+
+
+## 2 December 2026 — Dockets 280 and 281 distinguished from sale replies
+
+The latest docket index lists Docket 280 as Character Technologies' letter responding to the creditors' committee's sealed discovery-dispute letter (Docket 274). It is not identified as the debtor's reply in support of the sale or its response to the states' objections. Docket 281 is an individual response to the proposed sale notice filed by Ana Carolina Hernandez-Rodriguez, not a debtor filing. The debtor's sale replies were reported due at 11:59 p.m. ET on 2 December; their filing was not identified in the docket snapshot reviewed.
+
+The Docket 265 entry title expressly confirms an order authorising designation of Smirks and Pangs as additional stalking-horse purchaser and granting related relief. This corrects the earlier uncertainty about whether the designation order existed. It does not establish final sale approval or auction victory. No auction-results or cancellation notice was found through Docket 283.
+
+Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [DataPacts tracker](https://datapacts.com/cases/character-ai/).

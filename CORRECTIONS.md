@@ -45,3 +45,12 @@ Material corrections should be dated here. Do not silently rewrite a historical 
 - Clarified that the 1 December auction was scheduled, but the reviewed evidence does not establish its outcome, cancellation or adjournment.
 - Clarified that Docket 273 is a deposition notice for 2 December, not proof of completed testimony. The company's written replies were due that day under the proposed schedule; obtain the filing before describing its arguments.
 - Sources: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); [PPC Land, ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/).
+
+
+## 2 December 2026 — Docket 265 and auction-status refinement
+
+- Earlier research described Docket 265 as not confirmed. Specialist docket trackers now report that the 30 November order designated Smirks and Pangs Acquisition LLC as the additional stalking-horse purchaser and granted bid protections. The underlying PDF was not independently retrieved in this update, so this is identified as secondary-source reporting.
+- This does not mean Smirks and Pangs won the 1 December auction or that the court approved/closed the sale. Auction occurrence and results remain unverified; the reviewed docket tracker snapshot showed no results or cancellation notice.
+- Docket 274 is listed as a sealed discovery-dispute letter from the creditors' committee. Its subject is unknown; no inference is made that it concerns the states' deposition.
+- North Carolina's AG publicly asserted that the proposed data sale implicates chat histories from over 21 million U.S. accounts, including over 2.1 million child-registered accounts. These are attributed AG claims, not independently audited figures or judicial findings.
+- Sources: [ElevenFlo](https://elevenflo.com/cases/character-technologies-inc-20283), [DataPacts](https://datapacts.com/cases/character-ai/), [North Carolina DOJ](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/).

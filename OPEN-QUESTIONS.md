@@ -77,3 +77,11 @@ The following questions should be answered from the live docket and operative ag
 ## Publication checklist
 
 For every resolved question, record the document title, docket number, filing date, page, direct URL, and whether it is proposed or entered. Attribute allegations to the filing party and never describe them as findings unless the court has made a finding. A secondary docket index is a discovery aid, not a substitute for reading the actual filing.
+
+
+## Auction and revised report deadline
+
+- [ ] Obtain the auction results notice, if filed, and verify the winning bidder for each asset group. Confirm whether the auction was adjourned or cancelled if no notice appears.
+- [ ] Check for the consumer privacy ombudsman's sealed report filed by 30 November under the revised 7 December hearing schedule.
+- [ ] Check whether a redacted public version of the ombudsman's report was approved and filed.
+- [ ] Obtain the company's 2 December written replies to sale objections and distinguish its assertions from judicial findings.

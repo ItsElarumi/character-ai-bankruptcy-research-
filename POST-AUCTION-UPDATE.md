@@ -90,3 +90,14 @@ See [SOURCES.md](SOURCES.md) for the source register and source-quality notes. K
 - [PPC Land — privacy ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/)
 - [PPC Land — U.S. Trustee objection analysis](https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/)
 - [DataPacts case tracker](https://datapacts.com/cases/character-ai/)
+
+
+## December 2 discovery: sworn examination of Character Technologies
+
+An amended Rule 30(b)(6) deposition notice, filed 1 December as Docket 273, schedules the company's examination by the NAAG Client States (35 states and the District of Columbia) for 2 December 2026 at 12:00 p.m. Eastern, remotely and with stenographic recording. It supersedes Docket 199 and states that only the date and time changed. This is a scheduled examination; the notice itself does not establish that it has taken place or disclose testimony.
+
+The 15 topics cover categories of personal information including minors' data; privacy policies and representations; consent, opt-outs, access and deletion; age verification; model development and training; databases and storage buckets; third-party processors; data and models in the Disney and Smirks and Pangs asset packages; notices to users and parents; data used in Disney-licensed technology and exclusions from that license; whether models sold to Smirks and Pangs can reproduce or reveal personal information; removal of data from models and training datasets before transfer; and overlapping assets and safeguards available to both purchasers.
+
+The notice is primary evidence of the questions the states intend to ask, not evidence of the company's answers. The transcript's existence, availability, contents, and any sealing/redaction status remain unverified. See [Stretto](https://cases.stretto.com/chartech/) and [PPC Land's 1 December analysis](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/).
+
+The same reporting says the privacy ombudsman's sealed report was due no later than 30 November after the hearing was moved to 7 December. This research has not verified a docket entry for that report or its contents. Because the order contemplates sealed treatment, absence of a public copy does not prove non-filing. The company's written replies to sale objections were also scheduled for 2 December; obtain the actual filing before summarising the debtor's positions.

@@ -19,6 +19,10 @@
 | 30 November 2026 | Court enters order authorising Smirks and Pangs as additional stalking-horse purchaser | Docket 265; identified by docket-index reporting |
 | 30 November 2026 | Debtor files notice rescheduling sale hearing to 7–8 December | Docket 269; identified by docket-index reporting |
 | 1 December 2026, 10:00 a.m. ET | Auction date under original procedures | Date passed; occurrence and result not established by material reviewed |
+| 1 December 2026 | Amended Rule 30(b)(6) deposition notice filed as Docket 273 | Schedules state examination for 2 December at noon ET; 15 topics unchanged |
+| 2 December 2026, 12:00 p.m. ET | Rule 30(b)(6) examination of Character Technologies noticed by 35 states and D.C. | Scheduled; testimony and transcript not yet verified |
+| 2 December 2026 | Company replies to sale objections due under proposed discovery schedule | Actual filing and contents not yet verified |
+| 2 December 2026 | Privacy ombudsman report reportedly due by 30 November | Filing and contents not verified; report may be sealed |
 | 2 December 2026 | Latest docket-index entries include response and discovery-related filings | No auction-results notice or final sale order identified in material reviewed |
 
 ## Current procedural position (2 December 2026)

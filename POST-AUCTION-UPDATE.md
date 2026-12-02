@@ -1,75 +1,92 @@
-# Post-auction status update
+# Post-auction status and privacy investigation
 
 **Checked:** 2 December 2026  
 **Case:** *In re Character Technologies, Inc.*, No. 26-11603 (BLS)  
-**Purpose:** Update the 5 November transaction notice using later docket-index entries and publicly accessible filing material.
+**Court:** U.S. Bankruptcy Court for the District of Delaware
 
-> **Evidence limitation:** This update is based on the docket index and secondary case tracking identified in [SOURCES.md](SOURCES.md), plus the publicly accessible copy of Docket 219. It is not a complete review of the PACER docket or every underlying PDF. Treat this as a carefully attributed status update, not a legal opinion.
+> **Evidence note:** This is a dated research snapshot, not a complete PACER docket review. The full text of Docket 219 is available from a state government source. Details of Dockets 265 and 269 are cross-checked against docket-index reporting; obtain the actual signed/order PDFs before quoting their full terms. Objections are attributed to their filers, not presented as judicial findings.
 
-## 1. The additional stalking-horse purchaser was authorised
+## 1. Additional stalking-horse purchaser
 
-The later docket index identifies **Docket 265**, an order signed on 30 November 2026, titled *Order (I) Authorizing the Debtor to Designate Smirks and Pangs Acquisition LLC, as Additional Stalking Horse Purchaser and (II) Granting Related Relief*. This is a material update to the original 5 November notice.
+Docket-index reporting identifies **Docket 265**, entered on 30 November 2026, as an order authorising **Smirks and Pangs Acquisition LLC** as the additional stalking-horse purchaser for assets other than the Disney Target Assets and granting related bid protections. Secondary reporting describes the stalking-horse consideration as USD 10 million cash and a USD 350,000 termination payment if outbid. The executed agreement and order control; verify the precise asset scope, liabilities, conditions and protections against those primary documents.
 
-The additional designation concerns assets other than the Disney Target Assets. Secondary docket reporting describes the proposed consideration as USD 10 million in cash plus assumption of specified liabilities, with a USD 350,000 termination payment. The exact operative terms must be checked against Docket 265 and the executed agreement before being treated as definitive.
+A 24 November supplemental notice reportedly identified Smirks and Pangs as a wholly owned subsidiary of **Octave Fund I, LLC**. The states' Docket 219 objection, filed 20 November, predates that public ownership clarification and should be read in that chronological context.
 
-**Crucial distinction:** approval of a stalking-horse designation does not establish that Smirks and Pangs won an auction, that a final sale was approved, or that the transaction closed.
+**This is approval of an opening-bid designation, not a finding that Smirks and Pangs won the auction, acquired the assets, or closed a transaction.**
 
-## 2. The states' objection
+## 2. Coalition of States objection — Docket 219
 
-A coalition of 41 states and the District of Columbia filed an objection on 20 November 2026, identified as **Docket 219**, titled *The Coalition of States Objection to the Debtor's Additional Stalking Horse Sale*. A publicly accessible copy is hosted by the California Department of Justice.
+On 20 November 2026, a coalition of 41 states and the District of Columbia filed *The Coalition of States Objection to the Debtor's Additional Stalking Horse Sale* (Docket 219). A full 44-page copy is publicly hosted by the Minnesota Attorney General.
 
-The filing raises concerns about the proposed transfer of consumer information and asks the court to exclude specified categories of sensitive information and related models from the proposed sale. These are the objecting authorities' arguments and requested protections. They are **not findings by the bankruptcy court**.
+The filing alleges that the proposed transaction would include the Character.AI platform and extensive private customer information. It specifically identifies chat histories associated with more than 21 million U.S. accounts, including accounts registered to minors, and refers to metadata such as IP addresses, records concerning child sexual exploitation and users' suicidal crises, risk scores, and models trained on the information.
 
-The complete filing and exhibits should be read before describing the exact categories, scope of requested relief, or subsequent response.
+The states argue that bankruptcy does not displace applicable state privacy and consumer-protection laws. They ask the court to exclude specified categories of information and impose conditions on any sale. These statements are the states' allegations, legal arguments and requested relief. They are **not established facts by judicial finding**, and the filing does not itself prove that every listed category will be transferred.
 
-## 3. Sale hearing rescheduled
+Primary source: [Docket 219 — full PDF, Minnesota Attorney General](https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf).
 
-The docket index identifies **Docket 269**, filed on 30 November 2026, as the debtor's *Notice of Rescheduled Sale Hearing and Other Sale Process Dates*. It lists the sale hearing for **7 and 8 December 2026 at 9:30 a.m. Eastern Time**, replacing the original 3–4 December dates in the 5 November notice.
+## 3. Consumer privacy ombudsman
 
-The 1 December auction date remained the scheduled date in the status material reviewed. The fact that the date passed does not prove that an auction occurred.
+The court directed appointment of a consumer privacy ombudsman in Docket 181 (17 November). The U.S. Trustee's notice in Docket 182 (18 November) appointed **Lucy L. Thomson**.
 
-## 4. What is known about the auction result?
+The appointment is important because 11 U.S.C. § 332(b) allows the ombudsman to assist the court by addressing the debtor's privacy policy, potential privacy gains or losses to consumers, costs or benefits, and alternatives that could mitigate harm. The order reportedly requires a report to be filed under seal no later than seven days before a hearing involving a sale, transfer or lease of personally identifiable information. The ombudsman is also subject to statutory confidentiality obligations.
 
-The docket-index material reviewed through 2 December 2026 did not identify a filed auction-results notice or final sale order. The entries shown for 1–2 December include service, discovery-dispute and other procedural filings, but no entry identified as a notice of winning bidder.
+The existence of an appointment does not establish the report's conclusions. The report's public availability, any redacted version, and any recommendations or testimony must be checked against the docket. Do not infer the report's contents from the appointment or from commentary about it.
 
-This should be phrased narrowly:
+## 4. U.S. Trustee objection to the Disney sale — Docket 232
 
-- **Supported:** no auction-results notice or final sale order was identified in the docket material reviewed through 2 December.
-- **Not supported:** the auction definitely did not happen.
-- **Not supported:** Disney won.
-- **Not supported:** Smirks and Pangs won.
-- **Not supported:** either transaction closed.
+The U.S. Trustee filed an objection on 24 November (Docket 232) asking the court to deny the debtor's sale motion. Secondary reporting on the filing describes arguments concerning the timing and legal effect of releases connected with the Disney arrangement, the prepetition agreements and employee transfers, and the extent to which the proposed sale process could validate those arrangements.
 
-A definitive answer requires checking the latest official docket and any subsequent notices or orders.
+The objection also questions the explanation for funds Character Technologies received from Google in 2024. These are arguments made by the U.S. Trustee, not findings by the court. The complete filing and any debtor response or court ruling should be read before drawing conclusions.
 
-## 5. Current status table
+Primary docket reference: [Stretto case portal](https://cases.stretto.com/chartech/). Secondary filing analysis: [PPC Land — U.S. Trustee objection, 25 November 2026](https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/).
 
-| Issue | Status as of 2 December 2026 |
+## 5. Sale hearing rescheduled
+
+Docket-index reporting identifies Docket 269, filed 30 November, as a notice rescheduling the sale hearing to **7 and 8 December 2026 at 9:30 a.m. Eastern Time**. This replaces the original 3–4 December dates in the 5 November company notice. The 1 December auction date remained on the published schedule.
+
+## 6. Auction result: not established
+
+The docket-index material reviewed through 2 December 2026 did not identify a notice of auction results, a winning-bidder notice, or a final sale order. This is a limited search finding, not proof that an auction did not take place.
+
+- **Supported:** the auction was scheduled for 1 December under the bidding procedures.
+- **Supported:** the sale hearing was rescheduled to 7–8 December.
+- **Not established:** whether the auction occurred, was cancelled, or was adjourned.
+- **Not established:** whether Disney, Smirks and Pangs, or another bidder won.
+- **Not established:** the final consideration, final asset scope, or closing status.
+
+## 7. Status table as of 2 December 2026
+
+| Issue | Evidence-based status |
 |---|---|
-| Disney stalking-horse transaction | Remains a proposed transaction for defined Disney Target Assets; final outcome not established |
-| Smirks and Pangs designation | Authorised by order identified as Docket 265 on 30 November |
-| States' objection | Filed as Docket 219; arguments remain attributable to the objectors |
-| Auction | Scheduled for 1 December; occurrence and result not confirmed by the docket material reviewed |
-| Winning bidder(s) | Not confirmed |
-| Sale hearing | Rescheduled to 7–8 December at 9:30 a.m. ET under Docket 269 |
-| Final sale order | Not identified in material reviewed |
-| Closing | Not established |
+| Disney transaction | Stalking-horse proposal for defined Disney Target Assets; final outcome unresolved |
+| Smirks and Pangs | Additional stalking-horse designation authorised by Docket 265, according to docket-index reporting |
+| Octave Fund I | Reported as the parent of Smirks and Pangs in a 24 November supplemental notice |
+| States' objection | Docket 219 filed by 41 states and D.C.; objections and requested relief remain attributable to the filers |
+| Privacy ombudsman | Lucy L. Thomson appointed under Dockets 181–182; report contents/outcome not established here |
+| U.S. Trustee objection | Docket 232 asks the court to deny the sale motion; no ruling established here |
+| Auction | Scheduled for 1 December; occurrence and result not confirmed in records reviewed |
+| Sale hearing | 7–8 December 2026, 9:30 a.m. ET, according to Docket 269 |
+| Final sale order / closing | Not identified in the material reviewed |
 
-## 6. Immediate research priorities
+## 8. Immediate verification queue
 
-1. Obtain the complete signed Docket 265 order and verify the exact scope and conditions of the Smirks and Pangs designation.
-2. Obtain the executed Smirks and Pangs asset-purchase agreement and schedules.
-3. Read Docket 219 and all exhibits, then identify responses and any court ruling.
-4. Obtain Docket 269 and its attached revised sale-process schedule.
-5. Search the official Stretto docket for an auction-results notice, cancellation/adjournment notice, sale motion replies, hearing transcript, and final sale order.
-6. Locate and review the consumer privacy ombudsman's appointment and any report or recommendation.
-7. Compare any final transaction documents with the proposed agreements, especially provisions dealing with user information, minors, retention, deletion, security, and onward transfer.
+1. Obtain the complete signed Docket 265 order and the executed Smirks and Pangs asset-purchase agreement, including schedules.
+2. Read Docket 219 in full, including Exhibits A–C, and identify any response, joinder, hearing transcript or ruling.
+3. Obtain Dockets 181 and 182 and check for the ombudsman's sealed report, a public redacted report, or related court orders.
+4. Obtain Docket 232 and the debtor's response; distinguish the Trustee's arguments from judicial findings.
+5. Obtain Docket 269 and confirm the revised calendar from the actual filing.
+6. Check the official docket for auction results, adjournment/cancellation notices, final sale orders, and closing notices.
+7. Compare the operative agreements and final orders for data categories, permitted uses, retention, deletion, security, onward transfer, and protections for minors.
 
 ## Sources
 
-See [SOURCES.md](SOURCES.md) for the case portal, the publicly hosted Docket 219 filing, and secondary docket-index references. The main discovery references are:
+See [SOURCES.md](SOURCES.md) for the source register and source-quality notes. Key records:
 
-- [Stretto case portal](https://cases.stretto.com/chartech/)
-- [Docket index — Character Technologies, Inc.](https://elevenflo.com/cases/character-technologies-inc-20283/docket)
-- [Coalition of States objection, Docket 219 (California DOJ-hosted PDF)](https://oag.ca.gov/system/files/attachments/press-docs/characterai.pdf)
-- [DataPacts case tracker (checked 2 December 2026)](https://datapacts.com/cases/character-ai/)
+- [Stretto official case portal](https://cases.stretto.com/chartech/)
+- [Docket 219 — full PDF, Minnesota Attorney General](https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf)
+- [ElevenFlo docket index](https://elevenflo.com/cases/character-technologies-inc-20283)
+- [Docket 265 — indexed order entry](https://elevenflo.com/cases/character-technologies-inc-20283)
+- [Docket 269 — indexed notice entry](https://elevenflo.com/cases/character-technologies-inc-20283)
+- [PPC Land — privacy ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/)
+- [PPC Land — U.S. Trustee objection analysis](https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/)
+- [DataPacts case tracker](https://datapacts.com/cases/character-ai/)

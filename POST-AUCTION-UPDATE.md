@@ -101,3 +101,15 @@ The 15 topics cover categories of personal information including minors' data; p
 The notice is primary evidence of the questions the states intend to ask, not evidence of the company's answers. The transcript's existence, availability, contents, and any sealing/redaction status remain unverified. See [Stretto](https://cases.stretto.com/chartech/) and [PPC Land's 1 December analysis](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/).
 
 The same reporting says the privacy ombudsman's sealed report was due no later than 30 November after the hearing was moved to 7 December. This research has not verified a docket entry for that report or its contents. Because the order contemplates sealed treatment, absence of a public copy does not prove non-filing. The company's written replies to sale objections were also scheduled for 2 December; obtain the actual filing before summarising the debtor's positions.
+
+
+## Clarification: ombudsman report deadline after hearing reschedule
+
+The sale hearing was moved from 3–4 December to 7–8 December 2026. The ombudsman's report deadline under the November 17 order is no later than seven days before the hearing. On the revised 7 December start date, the corresponding deadline is **30 November 2026** (not 26 November, which applied to a 3 December hearing). Secondary reporting dated 1 December confirms this calculation. The report is to be filed under seal initially; a public redacted version is subject to the court's process. This research has not verified the sealed filing or any public redacted report. Do not infer non-filing from the absence of a public copy.
+
+Source: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/); see also [PPC Land's ombudsman appointment analysis](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/).
+
+
+## Auction result and December 2 testimony status
+
+The auction was scheduled for 1 December 2026 at 10:00 a.m. Eastern under the bidding procedures. The material reviewed for this update does not establish whether it proceeded, was adjourned, or resulted in winning-bidder notices. Likewise, Docket 273 schedules the states' deposition for noon Eastern on 2 December; it does not establish that the examination occurred or disclose testimony. The company's written replies to sale objections were due by 11:59 p.m. on 2 December under the proposed schedule reported by PPC Land; obtain the actual filing before attributing positions to the debtor.

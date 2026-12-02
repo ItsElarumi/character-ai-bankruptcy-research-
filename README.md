@@ -27,6 +27,12 @@ The 1 December auction date has passed. The materials reviewed for this snapshot
 
 This project examines the proposed Disney transaction for defined “Disney Target Assets”, the wider Chapter 11 sale process, the proposed transfer of consumer-platform assets and information, objections by public authorities, and privacy and data-protection questions affecting users, including users in the UK.
 
+## 2 December privacy discovery
+
+Docket 273 schedules a Rule 30(b)(6) examination of Character Technologies by 35 states and the District of Columbia for 2 December at noon ET. Its 15 topics include minors' information, consent and deletion, vendors, data in each buyer's asset package, and whether models can reveal personal information. The notice establishes planned questions, not the company's answers. The ombudsman's sealed report was reportedly due by 30 November, but its filing and contents have not been verified.
+
+See [Post-auction and privacy update](POST-AUCTION-UPDATE.md) and [Privacy and regulatory objections](PRIVACY-OBJECTIONS.md).
+
 ## Research standards
 
 - Primary court records and signed orders take precedence over reporting.

@@ -85,3 +85,14 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Check for the consumer privacy ombudsman's sealed report filed by 30 November under the revised 7 December hearing schedule.
 - [ ] Check whether a redacted public version of the ombudsman's report was approved and filed.
 - [ ] Obtain the company's 2 December written replies to sale objections and distinguish its assertions from judicial findings.
+
+
+## New docket checks — 2 December
+
+- [ ] Retrieve and inspect Docket 265 itself; verify scope of designation, bid protections, findings and exact effective date.
+- [ ] Check for a Docket 280+ auction-results notice, cancellation/adjournment notice or other filing confirming whether the 1 December auction occurred and naming winning bidder(s).
+- [ ] Retrieve Docket 274 or any related public order; do not infer the sealed discovery dispute's subject.
+- [ ] Confirm whether the Docket 273 deposition occurred at noon on 2 December; identify the designated witness and locate transcript, declaration or public filing reporting answers.
+- [ ] Locate the debtor's actual 2 December replies supporting sale and summarise each response with docket citations.
+- [ ] Verify the sealed ombudsman report and any public redacted version.
+- [ ] Independently assess the North Carolina AG's stated figures of 21 million U.S. accounts and 2.1 million child-registered accounts against the underlying filing or evidence.

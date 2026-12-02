@@ -99,3 +99,10 @@ For every new document, add its title, docket number, filing or entry date, dire
 - [DataPacts — Character.AI Chapter 11 tracker](https://datapacts.com/cases/character-ai/) — independent secondary docket tracker, checked 2 December; reports no auction-results notice or sale order in its docket snapshot.
 - [PPC Land — Docket 273 amended deposition notice](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/) — secondary report on scheduled states' examination and 15 topics.
 - [North Carolina Department of Justice — 30 November 2026 release](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/) — official AG statement about the states' objection and its asserted account figures; advocacy position, not court finding or independent audit.
+
+
+## Docket entries checked 2 December 2026
+
+- [ElevenFlo — Character Technologies docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket) — secondary docket interface listing Dockets 265 and 274–283. Docket 265 is titled as an order authorising the additional stalking-horse designation; Docket 280 is the debtor's response letter to the committee's discovery-dispute letter; Docket 281 is an individual response to the sale notice. The underlying Docket 265/280/281 PDFs were not downloaded for this update.
+- [DataPacts — Character.AI Chapter 11 tracker](https://datapacts.com/cases/character-ai/) — status checked 2 December; reports no auction-results notice or cancellation notice and gives the 2 December 11:59 p.m. ET deadline for replies in support of the sale.
+- [Character.AI — Chapter 11 update and transaction notice](https://blog.character.ai/chapter-11-update-and-transaction-notice/) — debtor's 5 November notice explaining the bidding process and Stretto case website.

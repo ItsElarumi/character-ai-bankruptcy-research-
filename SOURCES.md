@@ -2,7 +2,7 @@
 
 **Research snapshot:** 2 December 2026
 
-This register separates primary records and official legal materials from secondary docket indexes and general legal guidance. A link is not proof that every document on the destination page has been reviewed. For court-procedure claims, record the docket number, filing date, document title, page, and whether the document is proposed or entered.
+This register separates primary records and official legal materials from secondary docket indexes and reporting. A link is not proof that every document on the destination page has been reviewed. For court-procedure claims, record the docket number, filing date, document title, page, and whether the document is proposed or entered.
 
 ## Primary case sources
 
@@ -14,45 +14,63 @@ This register separates primary records and official legal materials from second
    https://cases.stretto.com/chartech/  
    Official case-information portal identified by the company notice. Use it to locate filed notices, motions, objections, proposed orders, signed orders, auction results, and hearing updates. Verify each document individually.
 
-3. **United States Bankruptcy Court — District of Delaware.**  
-   https://www.deb.uscourts.gov/  
-   Court information and access routes. The case portal and docket documents remain the direct references for this proceeding.
+3. **Coalition of States — Objection to the Debtor's Additional Stalking Horse Sale, Docket 219 (filed 20 November 2026), 44 pages.**  
+   Public full-text PDF hosted by the Minnesota Attorney General: https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf  
+   Primary filing. It identifies the coalition's allegations, legal arguments, and requested relief concerning the proposed transfer of the Character.AI platform and user information. Attribute all claims to the objecting states and D.C.; they are not judicial findings.
 
-4. **Coalition of States — Objection to the Debtor's Additional Stalking Horse Sale, Docket 219 (filed 20 November 2026).**  
-   Public copy hosted by the California Department of Justice: https://oag.ca.gov/system/files/attachments/press-docs/characterai.pdf  
-   Primary filing text. This is an objection submitted by state and District of Columbia authorities; its assertions and requested relief must be attributed to the filers and must not be presented as findings by the court.
+4. **U.S. Trustee — Objection to the Debtor's Sale Motion, Docket 232 (filed 24 November 2026).**  
+   Locate through the official Stretto case portal: https://cases.stretto.com/chartech/  
+   The filing asks the court to deny the sale motion. The issues described in secondary reporting include the prepetition Disney agreements, releases, employee arrangements, and the explanation for funds received from Google. Read the full filing and any response before relying on a detailed summary.
+
+5. **Order Directing Appointment of Consumer Privacy Ombudsman, Docket 181 (signed 17 November 2026), and Notice of Appointment, Docket 182 (filed 18 November 2026).**  
+   Locate through Stretto: https://cases.stretto.com/chartech/  
+   The appointment notice identifies Lucy L. Thomson. The order and notice describe the ombudsman's role under 11 U.S.C. § 332, confidentiality obligations, and a sealed-report process. The report's contents and public status must be verified separately.
+
+6. **Docket 265 — Order authorising Smirks and Pangs Acquisition LLC as additional stalking-horse purchaser (30 November 2026).**  
+   Locate through Stretto: https://cases.stretto.com/chartech/  
+   The existence and subject of the order are reported by secondary docket indexes. Obtain the signed primary order and executed agreement before quoting the full terms.
+
+7. **Docket 269 — Notice rescheduling sale hearing (30 November 2026).**  
+   Locate through Stretto: https://cases.stretto.com/chartech/  
+   Docket-index reporting identifies the new hearing dates as 7–8 December 2026 at 9:30 a.m. ET. Verify the actual notice and any attached revised schedule.
 
 ## Docket-index and secondary discovery sources
 
-5. **ElevenFlo — Character Technologies, Inc. docket index.**  
-   https://elevenflo.com/cases/character-technologies-inc-20283/docket  
-   Secondary docket index used to identify docket entries through Docket 283 dated 2 December 2026, including Docket 265 (order authorising Smirks and Pangs as additional stalking-horse purchaser) and Docket 269 (notice rescheduling the sale hearing). Use the index to locate documents; obtain the actual docket PDFs before making detailed claims about their wording or legal effect.
+8. **ElevenFlo — Character Technologies, Inc. docket index.**  
+   https://elevenflo.com/cases/character-technologies-inc-20283  
+   Secondary docket index used to identify entries including Dockets 265 and 269 and later docket activity. Use the index to locate documents; obtain actual docket PDFs before making detailed claims about their wording or legal effect.
 
-6. **DataPacts — In re Character Technologies case tracker (checked 2 December 2026).**  
+9. **DataPacts — In re Character Technologies case tracker (checked 2 December 2026).**  
    https://datapacts.com/cases/character-ai/  
-   Secondary research summary with references to Dockets 106, 164, 181–182, 203, 219, 234, 255, 265 and 269. Useful for discovery and cross-checking, not a substitute for the underlying filings. Its report states that no auction-results notice or sale order appeared in the docket material it reviewed as of 2 December 2026.
+   Secondary research summary with references to Dockets 106, 164, 181–182, 203, 219, 232, 234, 255, 265 and 269. Useful for discovery and cross-checking, not a substitute for underlying filings.
+
+10. **PPC Land — “Character.ai's planned data sale gets a $650-an-hour privacy ombudsman” (19 November 2026).**  
+    https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/  
+    Secondary analysis of Dockets 181–182 and the statutory role of the ombudsman. Use the actual orders and appointment notice as primary sources.
+
+11. **PPC Land — “Disney's $20m Character.ai deal faces objection from US bankruptcy watchdog” (25 November 2026).**  
+    https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/  
+    Secondary analysis of Docket 232. Attribute the legal positions to the U.S. Trustee.
 
 ## Legal and regulatory references
 
-7. **U.S. Bankruptcy Code, 11 U.S.C. § 363 — Use, sale, or lease of property.**  
-   https://www.law.cornell.edu/uscode/text/11/363  
-   General statutory context for asset sales. For formal legal work, consult the official U.S. Code and relevant court decisions.
+12. **U.S. Bankruptcy Code, 11 U.S.C. § 363 — Use, sale, or lease of property.**  
+    https://www.law.cornell.edu/uscode/text/11/363
 
-8. **UK General Data Protection Regulation.**  
-   https://www.legislation.gov.uk/eur/2016/679/contents  
-   Statutory text relevant to UK data-protection analysis where territorial scope and processing conditions are met.
+13. **11 U.S.C. § 332 — Consumer privacy ombudsman.**  
+    https://www.law.cornell.edu/uscode/text/11/332
 
-9. **Data Protection Act 2018.**  
-   https://www.legislation.gov.uk/ukpga/2018/12/contents  
-   UK legislation supplementing the data-protection framework.
+14. **UK General Data Protection Regulation.**  
+    https://www.legislation.gov.uk/eur/2016/679/contents
 
-10. **Information Commissioner's Office (ICO).**  
-    https://ico.org.uk/  
-    UK regulator guidance and information for individuals and organisations.
+15. **Data Protection Act 2018.**  
+    https://www.legislation.gov.uk/ukpga/2018/12/contents
 
-11. **ICO — International transfers guidance.**  
-    https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/  
-    Guidance relevant to transfers of personal data outside the UK. The applicable mechanism depends on the specific transfer and current law.
+16. **Information Commissioner's Office (ICO).**  
+    https://ico.org.uk/
+
+17. **ICO — International transfers guidance.**  
+    https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/
 
 ## Source-quality rules
 
@@ -60,17 +78,8 @@ This register separates primary records and official legal materials from second
 - **Secondary:** reporting and docket indexes that identify and link to underlying docket documents.
 - **Lead only:** commentary, social posts, search snippets, and unsourced summaries.
 
-Do not treat a media headline as a court finding. Do not treat a proposed order as an entered order. Do not treat a stalking-horse bid as the auction result or final consideration. Attribute objections and allegations to the party making them.
+Do not treat a media headline as a court finding. Do not treat a proposed order as an entered order. Do not treat a stalking-horse designation as the auction result or final consideration. Attribute objections and allegations to the party making them.
 
 ## Source maintenance
 
-For every new document, add:
-- document title;
-- docket number;
-- filing or entry date;
-- direct PDF or docket URL;
-- page(s) supporting the claim;
-- status (filed, proposed, signed, entered, sealed, or redacted);
-- date accessed.
-
-If a link becomes unavailable, preserve its title and docket metadata and identify an official archive or court source. Never silently replace a primary source with a secondary summary.
+For every new document, add its title, docket number, filing or entry date, direct PDF or docket URL, page(s) supporting the claim, status (filed, proposed, signed, entered, sealed, or redacted), and date accessed. If a link becomes unavailable, preserve its title and docket metadata and identify an official archive or court source. Never silently replace a primary source with a secondary summary.

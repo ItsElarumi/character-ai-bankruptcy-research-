@@ -1,7 +1,7 @@
 # Procedural timeline
 
 **Snapshot:** 2 December 2026  
-**Primary starting point:** Character.AI transaction notice dated 5 November 2026. Later entries below identify the docket references reported in the docket index and source register.
+**Primary starting point:** Character.AI transaction notice dated 5 November 2026. Later entries distinguish primary filing material from docket-index reporting.
 
 | Date | Event | Status |
 |---|---|---|
@@ -9,27 +9,31 @@
 | 13 October 2026 | Date of Disney stalking-horse agreement | Stated in company notice |
 | 4 November 2026 | Bidding Procedures Order entered, Docket 106 | Stated in company notice |
 | 5 November 2026 | Character.AI publishes transaction notice | Company publication |
-| 14 November 2026 | Debtor designates Smirks and Pangs Acquisition LLC as additional stalking-horse purchaser for assets other than Disney Target Assets | Reported in Docket 164; see Docket 265 |
-| 18 November 2026 | Lucy L. Thomson appointed consumer privacy ombudsman | Docket 182, as reported in the docket index |
-| 20 November 2026 | 41 states and the District of Columbia file objection to additional stalking-horse sale | Docket 219; publicly available copy hosted by California DOJ |
-| 24 November 2026, 12:00 p.m. ET | Bid deadline | Original deadline under Docket 106 |
-| 30 November 2026 | Court enters order authorising Smirks and Pangs as additional stalking-horse purchaser | Docket 265; secondary docket index records signed order |
-| 30 November 2026 | Debtor files notice rescheduling sale hearing to 7–8 December | Docket 269 |
-| 1 December 2026, 10:00 a.m. ET | Auction date under original procedures | Date passed; no auction-results notice identified in docket material reviewed through 2 December |
-| 1 December 2026 | Docket entries include service affidavit and discovery-related filings | Dockets 274–279; none is identified in the docket index as an auction-results notice |
-| 2 December 2026 | Further docket entries include a response to sale notice and discovery-dispute letter | Dockets 280–283; no final sale order identified in material reviewed |
+| 14 November 2026 | Debtor designates Smirks and Pangs Acquisition LLC as additional stalking-horse purchaser for assets other than Disney Target Assets | Reported in Docket 164 |
+| 17 November 2026 | Court directs appointment of consumer privacy ombudsman | Docket 181; secondary analysis of order |
+| 18 November 2026 | Lucy L. Thomson appointed consumer privacy ombudsman | Docket 182; appointment notice |
+| 20 November 2026 | 41 states and the District of Columbia file objection to additional stalking-horse sale | Docket 219; full PDF hosted by Minnesota Attorney General |
+| 24 November 2026 | U.S. Trustee files objection to sale motion | Docket 232; secondary analysis of filing |
+| 24 November 2026 | Supplemental notice reportedly identifies Octave Fund I, LLC as parent of Smirks and Pangs | Docket 234; verify actual notice |
+| 24 November 2026, 12:00 p.m. ET | Bid deadline | Bidding procedures |
+| 30 November 2026 | Court enters order authorising Smirks and Pangs as additional stalking-horse purchaser | Docket 265; identified by docket-index reporting |
+| 30 November 2026 | Debtor files notice rescheduling sale hearing to 7–8 December | Docket 269; identified by docket-index reporting |
+| 1 December 2026, 10:00 a.m. ET | Auction date under original procedures | Date passed; occurrence and result not established by material reviewed |
+| 2 December 2026 | Latest docket-index entries include response and discovery-related filings | No auction-results notice or final sale order identified in material reviewed |
 
 ## Current procedural position (2 December 2026)
 
-- The Disney stalking-horse transaction remains a proposal for the defined Disney Target Assets; no final sale outcome is established here.
-- Smirks and Pangs has been authorised as an additional stalking-horse purchaser by Docket 265, but that is not the same as confirmation that it won an auction or completed a purchase.
-- The 41-state and District of Columbia objection is a party filing, not a judicial finding.
+- Disney is the stalking-horse purchaser for the defined Disney Target Assets; the final outcome is not established.
+- Smirks and Pangs was authorised as an additional stalking-horse purchaser by Docket 265, according to docket-index reporting. This does not establish that it won or closed.
+- The Docket 219 coalition objection is a party filing. Its allegations and requested relief are not judicial findings.
+- The consumer privacy ombudsman was appointed under Dockets 181–182. The report's contents and public status are not established in this snapshot.
+- The U.S. Trustee filed Docket 232 asking the court to deny the sale motion. No ruling is established here.
 - The sale hearing is listed for 7 and 8 December 2026 at 9:30 a.m. ET under Docket 269.
-- No auction-results notice or final sale order was identified in the docket material reviewed through 2 December 2026.
+- No auction-results notice or final sale order was identified in the material reviewed through 2 December.
 
 ## Important limitations
 
-This is a dated research snapshot, not a live docket feed. A docket index is a discovery aid; obtain and read the actual filed document before relying on its full contents. A missing result in the material reviewed is not proof that an event did not occur.
+This is a dated research snapshot, not a live docket feed or complete PACER review. A docket index is a discovery aid; obtain and read the actual filed document before relying on its full contents. A missing result in the material reviewed is not proof that an event did not occur. The consumer privacy ombudsman's report may be sealed or subject to a later redaction process.
 
 ## Update protocol
 

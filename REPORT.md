@@ -153,3 +153,15 @@ For users, the most important unresolved issue is transparency about any persona
 ---
 
 See [SOURCES.md](SOURCES.md) for the source register, [TIMELINE.md](TIMELINE.md) for the dated procedural chronology, and [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) for the verification queue.
+
+## 10. Post-auction procedural update (2 December 2026)
+
+Later docket-index material changes the procedural picture described in the original 5 November notice. Docket 265 is identified as an order signed on 30 November authorising Smirks and Pangs Acquisition LLC as an additional stalking-horse purchaser for assets other than the Disney Target Assets. This is an authorisation of stalking-horse status, not proof that the purchaser won an auction or completed a sale.
+
+A coalition of 41 states and the District of Columbia filed an objection to the additional stalking-horse sale on 20 November (Docket 219). The objection raises concerns about proposed transfers of consumer information and requests protections for specified categories. Those are arguments and requests made by the objectors, not findings by the court. A publicly accessible copy is linked in [SOURCES.md](SOURCES.md).
+
+The debtor's notice at Docket 269, filed 30 November, rescheduled the sale hearing to 7 and 8 December 2026 at 9:30 a.m. Eastern Time. The 1 December auction date has passed, but the docket-index material reviewed through 2 December did not identify an auction-results notice or final sale order.
+
+Accordingly, this report does not identify Disney or Smirks and Pangs as the winning bidder, does not claim the auction definitely took place, and does not claim that either transaction closed. The status is provisional pending review of the actual docket documents and any later filings. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) for the detailed update and verification queue.
+
+**Source limitation:** the later procedural update relies in part on secondary docket indexes to identify filings. The complete text of every later docket document has not been independently reviewed. The actual signed order, notice, agreements, objections, responses, and any hearing transcript should be obtained before making detailed claims about their terms or legal effect.

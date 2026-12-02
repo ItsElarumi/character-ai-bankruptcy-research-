@@ -9,19 +9,22 @@ Independent, evidence-led public-interest research into Character Technologies, 
 ## Start here
 
 - [Full research report](REPORT.md)
+- [Post-auction status update](POST-AUCTION-UPDATE.md)
 - [Chronology](TIMELINE.md)
 - [Sources and primary records](SOURCES.md)
 - [Research methodology](METHODOLOGY.md)
 - [Open questions](OPEN-QUESTIONS.md)
 - [Corrections and version history](CORRECTIONS.md)
 
+## Current procedural snapshot
+
+As checked on 2 December 2026, the docket-index material reviewed records an order entered on 30 November (Docket 265) authorising Smirks and Pangs Acquisition LLC as an additional stalking-horse purchaser for assets other than the Disney Target Assets. The sale hearing was rescheduled to 7–8 December 2026 (Docket 269). A coalition of 41 states and the District of Columbia filed an objection to the additional stalking-horse sale (Docket 219). The materials reviewed do not show an auction-results notice or final sale order. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md) for the evidence limits and docket references.
+
+**Important:** the scheduled 1 December auction date has passed. That does not, by itself, prove that an auction took place or identify a winner. Do not describe either proposed stalking-horse purchaser as the final winning bidder without a filed result or operative court order.
+
 ## Scope
 
 This project examines the proposed Disney transaction for defined “Disney Target Assets”, the wider Chapter 11 sale process, possible implications for Character.AI users, and privacy and data-protection questions.
-
-## Important status warning
-
-This repository is a dated research snapshot, not a live docket feed. The 5 November notice establishes the original timetable and describes proposed transactions. It does **not** by itself establish the result of the 1 December auction, the identity of any winning bidder, entry of a final sale order, or completion of a transaction. Later developments must be checked against filed documents and signed court orders.
 
 ## Research standards
 

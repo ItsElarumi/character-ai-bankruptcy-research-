@@ -1,0 +1,155 @@
+# Character.AI Chapter 11: Transaction Notice, Sale Process and User-Privacy Questions
+
+**Research snapshot:** 2 December 2026  
+**Debtor named in notice:** Character Technologies, Inc.  
+**Case:** *In re Character Technologies, Inc.*, No. 26-11603 (BLS)  
+**Court:** United States Bankruptcy Court for the District of Delaware
+
+> **Scope and caution:** This report analyses the 5 November 2026 Character.AI transaction notice supplied as the starting primary source for this project. It is a research briefing, not legal advice. It does not claim to have independently reviewed every filing on the live docket. Confirm current status through the official case portal before relying on any procedural statement.
+
+## Executive summary
+
+Character Technologies, Inc., the company behind Character.AI, filed a Chapter 11 petition on 12 October 2026, according to the company's transaction notice. The notice describes a court-supervised process to sell, license, or otherwise dispose of assets.
+
+The central distinction is that the notice concerns **specified Disney Target Assets**, not an unqualified purchase of the entire Character.AI company or consumer platform. Disney Worldwide Services, Inc. is identified as the stalking-horse purchaser for those defined assets. The notice refers to a transaction agreement, a Transition Services Agreement (TSA), and an Exclusivity and Prepayment Agreement.
+
+The notice also describes a competitive process for other assets. It sets out a bid deadline of 24 November 2026 at noon Eastern, an auction scheduled for 1 December 2026 at 10:00 a.m. Eastern, and an initial sale hearing date of 3–4 December 2026 at 9:30 a.m. Eastern. Those dates are the original timetable in the notice; any later changes and the auction result require separate docket verification.
+
+The public-interest questions extend beyond transaction price. If consumer-platform assets or personal information are proposed for transfer, users will reasonably want clear answers about what information is involved, who will control it, what purposes are permitted, how long it will be retained, and what rights users can exercise. The notice alone does not answer those questions.
+
+## 1. Case and Chapter 11 context
+
+The notice identifies the proceeding as *In re Character Technologies, Inc.*, Case No. 26-11603 (BLS), in the U.S. Bankruptcy Court for the District of Delaware. It states that the Chapter 11 petition was filed on 12 October 2026.
+
+Chapter 11 is a U.S. bankruptcy process that can allow a debtor to continue operating while it restructures, sells assets, negotiates with creditors, or pursues another court-supervised outcome. Filing a petition does not, by itself, prove that a service has shut down or that a particular transaction has completed.
+
+## 2. What the 5 November notice establishes
+
+The notice states that:
+- the petition was filed on 12 October 2026;
+- the Disney stalking-horse transaction agreement is dated 13 October 2026;
+- a Bidding Procedures Order was entered on 4 November 2026 (Docket No. 106);
+- Disney is the stalking-horse purchaser for defined Disney Target Assets;
+- the bid deadline was 24 November 2026 at 12:00 p.m. Eastern;
+- the auction was scheduled for 1 December 2026 at 10:00 a.m. Eastern;
+- the sale hearing was initially scheduled for 3–4 December 2026 at 9:30 a.m. Eastern;
+- the notice sets out a deadline for sale objections of 18 November 2026 at 4:00 p.m. Eastern.
+
+These are procedural details reproduced in the company notice. The notice is not proof that the auction occurred as scheduled, that a bidder won, or that the court entered a final sale order.
+
+## 3. Disney transaction: what can and cannot be said
+
+### Stalking-horse status
+
+A stalking-horse bidder provides an initial bid or agreement that serves as a baseline for a competitive sale process. It may receive protections under court-approved procedures, but stalking-horse status does not guarantee that the bidder will win.
+
+The notice identifies Disney Worldwide Services, Inc. as stalking-horse purchaser for the “Disney Target Assets”. It references:
+- a Stalking Horse Transaction Agreement;
+- a Transition Services Agreement;
+- an Exclusivity and Prepayment Agreement.
+
+### Defined assets, not necessarily the whole company
+
+The phrase “Disney Target Assets” matters. The exact assets and rights must be determined from the executed agreement, schedules, bidding procedures, and any final sale order. It is not accurate to shorten this into “Disney bought Character.AI” unless primary documents establish that much broader outcome.
+
+### Proposed sale-order provisions
+
+The notice describes a proposed Disney Sale Order containing provisions concerning transfer free and clear of specified interests, assumption of the TSA, releases, exculpation, injunctions, and liability limitations. A **proposed** order is a draft submitted for approval; it is not equivalent to a signed and entered order. The final text, objections, judicial findings, and applicable law determine the effect.
+
+This report does not offer a legal conclusion on the validity or enforceability of any clause.
+
+## 4. The wider asset-sale process
+
+The notice describes a process for bids covering assets beyond the Disney Target Assets. The original timetable includes a 24 November bid deadline and a 1 December auction.
+
+The existence of an auction timetable does not establish:
+- that an auction took place;
+- that any particular bidder won;
+- the final price;
+- which liabilities a buyer agreed to assume;
+- that a sale was approved by the court;
+- that a transaction closed.
+
+These are separate stages and should be documented separately as evidence becomes available. This report deliberately does not state a winning bidder or final sale price without a verified auction-results notice or court record.
+
+## 5. User privacy and data protection
+
+### Why the issue matters
+
+People may use conversational AI services for entertainment, creative writing, companionship, personal reflection, or discussions of sensitive subjects. A proposed transfer involving consumer-platform assets can therefore raise questions that are different from the transfer of ordinary business equipment or generic software.
+
+The important factual questions are:
+1. Is personal information included in the assets proposed for transfer?
+2. Which categories are included: account details, chat histories, prompts, moderation records, support tickets, device or network metadata, or derived information?
+3. Are any categories excluded, anonymised, aggregated, or segregated?
+4. Who becomes the controller or otherwise determines the purposes and means of processing?
+5. What purposes may the recipient use the information for?
+6. What retention, deletion, security, and onward-transfer restrictions apply?
+7. How are requests from users handled before and after any transaction?
+8. What additional safeguards apply to information relating to children?
+
+The notice, by itself, does not answer these questions. Do not claim that all conversations are being sold, that every user's data is included, or that a buyer has unrestricted rights unless the operative documents establish those facts.
+
+### UK users
+
+UK users should look for clear information about any change in the identity of the organisation responsible for their personal data, the purposes and legal basis for processing, retention, recipients, and any international transfer safeguards. The UK GDPR and Data Protection Act 2018 may be relevant depending on the organisations, processing activities, and territorial scope.
+
+Relevant official references:
+- [Information Commissioner's Office](https://ico.org.uk/)
+- [UK GDPR text](https://www.legislation.gov.uk/eur/2016/679/contents)
+- [Data Protection Act 2018](https://www.legislation.gov.uk/ukpga/2018/12/contents)
+- [ICO international transfers guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/)
+
+This report does **not** conclude that a proposed U.S. bankruptcy transfer does or does not comply with UK GDPR. That assessment would require evidence about the actual data, parties, purposes, legal bases, safeguards, and transfer arrangements.
+
+## 6. How to interpret the sale documents
+
+| Term | Meaning for this investigation |
+|---|---|
+| Stalking-horse bidder | Initial bidder under the court-approved process; not automatically the winner |
+| Bid deadline | Cut-off for submitting bids under the procedures |
+| Auction | Competitive bidding event; not itself final court approval |
+| Proposed sale order | Draft order submitted for the court's consideration |
+| Entered sale order | Court-approved order entered on the docket |
+| Closing | Completion of the transaction after required conditions are met |
+
+A careful report should identify each stage and cite the record establishing it.
+
+## 7. Assessment
+
+The 5 November notice provides a useful procedural map: it identifies the case, the Disney transaction for defined assets, the bidding process, key deadlines, and the original hearing timetable. It is not a plain-language explanation of the ultimate destination of every product, employee, intellectual-property right, or category of user data.
+
+The most responsible analysis is therefore conditional. The notice raises significant questions about asset scope, contractual protections, and the treatment of personal information, but it does not independently resolve them. The strongest next step is to compare the executed agreements and schedules with the live docket, objections, any privacy-ombudsman material, the auction-results notice, and the final sale order.
+
+## 8. Questions requiring answers
+
+- What is the exact scope of the Disney Target Assets in the executed agreement and schedules?
+- What rights are licensed, sold, excluded, or retained?
+- Were any additional stalking-horse bidders approved for other asset groups?
+- Did the 1 December auction take place, and what was its documented result?
+- What is the final consideration for each asset group?
+- What personal-information categories, if any, are included in any consumer-platform transaction?
+- What restrictions govern use, retention, deletion, security, and onward transfer?
+- What protections apply to information relating to minors?
+- What objections were filed, and how did the court resolve them?
+- What is the latest hearing date and what orders have actually been entered?
+- What specific notices and rights apply to users in the UK?
+
+## 9. Practical guidance for users
+
+- Read current privacy notices and official case updates rather than relying on social-media summaries.
+- Do not enter passwords, payment credentials, precise home addresses, or other secrets into chatbot conversations.
+- Use official data-export and privacy-request channels where available, and retain copies of requests and responses.
+- Do not assume that deleting an account automatically erases every backup, legal record, or dataset.
+- Equally, do not assume that a bankruptcy sale automatically authorises unlimited future processing.
+- Watch for notices identifying a new controller, new purposes, retention terms, and international-transfer safeguards.
+
+## Conclusion
+
+The 5 November 2026 notice describes a Chapter 11 sale process involving Disney and defined Disney Target Assets, alongside a wider competitive process for other assets. It does not establish that Disney acquired the entire Character.AI business, that the auction produced a particular winner, or that a final sale order was entered.
+
+For users, the most important unresolved issue is transparency about any personal information included in a proposed transaction and the safeguards that would apply after transfer. The report should be updated only when those points can be supported by primary records.
+
+---
+
+See [SOURCES.md](SOURCES.md) for the source register, [TIMELINE.md](TIMELINE.md) for the dated procedural chronology, and [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) for the verification queue.

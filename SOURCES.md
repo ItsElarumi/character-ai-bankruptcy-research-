@@ -90,3 +90,12 @@ For every new document, add its title, docket number, filing or entry date, dire
 18. **Amended Notice of Rule 30(b)(6) Deposition of Character Technologies, Inc., Docket 273 (filed 1 December 2026).** Locate through the [Stretto case portal](https://cases.stretto.com/chartech/). It supersedes Docket 199 and changes the date/time to 2 December 2026 at noon ET. It lists 15 matters for examination. The notice proves the planned scope and schedule, not what was said in testimony. Secondary document analysis: [PPC Land, 1 December 2026](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/).
 
 19. **Consumer privacy ombudsman's report deadline.** The 17 November order reportedly requires a sealed report no later than seven days before a hearing on a sale of personal information. With the sale hearing moved to 7 December, secondary reporting calculates 30 November as the deadline. The actual filing and contents have not been verified; check Stretto, noting that the report may be sealed.
+
+
+## Sources checked 2 December 2026
+
+- [ElevenFlo — Character Technologies case docket tracker](https://elevenflo.com/cases/character-technologies-inc-20283) — secondary docket index; reports Docket 265 designation order and lists recent entries including sealed Docket 274. Verify against Stretto/PACER before treating summaries as primary evidence.
+- [ElevenFlo — analysis of Docket 265 and asset package](https://elevenflo.com/cases/character-technologies-inc-20283/analysis) — secondary analysis of stalking-horse asset scope and bid protections.
+- [DataPacts — Character.AI Chapter 11 tracker](https://datapacts.com/cases/character-ai/) — independent secondary docket tracker, checked 2 December; reports no auction-results notice or sale order in its docket snapshot.
+- [PPC Land — Docket 273 amended deposition notice](https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/) — secondary report on scheduled states' examination and 15 topics.
+- [North Carolina Department of Justice — 30 November 2026 release](https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/) — official AG statement about the states' objection and its asserted account figures; advocacy position, not court finding or independent audit.

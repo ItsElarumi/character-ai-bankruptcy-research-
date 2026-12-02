@@ -96,3 +96,13 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Locate the debtor's actual 2 December replies supporting sale and summarise each response with docket citations.
 - [ ] Verify the sealed ombudsman report and any public redacted version.
 - [ ] Independently assess the North Carolina AG's stated figures of 21 million U.S. accounts and 2.1 million child-registered accounts against the underlying filing or evidence.
+
+
+## Follow-up after Dockets 280–283
+
+- [ ] Retrieve Docket 280 and its exhibit, if accessible, to determine what Character Technologies argued in response to the committee's sealed discovery-dispute letter; check for a court ruling.
+- [ ] Determine whether Docket 281 raises any substantive privacy or sale objection, while keeping it attributed to the individual filer.
+- [ ] Recheck after 2 December 11:59 p.m. ET for the debtor's actual replies supporting the sale; do not confuse Docket 280 with those replies.
+- [ ] Check for a post-auction notice naming winning bidder(s), cancellation/adjournment notice, or evidence no competing bids qualified.
+- [ ] Verify whether the states' 2 December deposition occurred and obtain a transcript or subsequent public summary.
+- [ ] Obtain the underlying Docket 265 order PDF and verify its precise relief and bid protections.

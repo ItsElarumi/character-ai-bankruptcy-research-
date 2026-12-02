@@ -52,3 +52,14 @@ When adding a later event, include the docket number, filing/entry date, documen
 - **2 December — Docket 273:** States' Rule 30(b)(6) examination scheduled for noon ET. No testimony or transcript verified.
 - **2 December — debtor replies:** Replies supporting sale reported due 11:59 p.m. ET under proposed schedule; actual filing not verified.
 - **7–8 December:** Sale hearing scheduled for 9:30 a.m. ET following Docket 269 notice.
+
+
+## 2 December 2026 — docket entries 280–283
+
+- **Docket 280:** Character Technologies filed a letter responding to the creditors' committee's sealed discovery-dispute letter (Docket 274); substance and any ruling not established by the docket title.
+- **Docket 281:** Ana Carolina Hernandez-Rodriguez filed an individual response to the proposed sale notice; not the debtor's sale-objection reply.
+- **Dockets 282–283:** Routine orders on counsel matters.
+- **Docket 265:** Docket title confirms an order authorising designation of Smirks and Pangs as additional stalking-horse purchaser and granting related relief; not final sale approval or auction victory.
+- **Auction result:** No winning-bidder or cancellation notice found through Docket 283; occurrence and outcome unverified.
+- **Debtor sale replies:** Reported due 2 December at 11:59 p.m. ET; no such reply identified in the docket snapshot reviewed.
+- **States' deposition:** Scheduled under Docket 273 for 2 December noon ET; testimony not verified.

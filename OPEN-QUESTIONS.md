@@ -146,3 +146,41 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Check whether an order has granted or denied Docket 293; do not assume the ombudsman report deadline moved.
 - [ ] Refresh the docket after the current first page; determine whether any new numbered entries after Docket 297 appear. The page's “305 entries” count is not a docket number.
 - [ ] Prepare for the 7–8 December sale hearing; obtain the court's final sale order(s), privacy conditions, and any rulings on Dockets 285, 287, 292 and 293.
+
+
+## Expanded platform-history verification queue — 3 December 2026
+
+### Privacy and data
+- [ ] Recover and compare complete archived Privacy Policy versions from 2021/2022, 2023, 2024, October 2025 and July 2026.
+- [ ] Recover all Terms of Service and Cookie Policy versions.
+- [ ] Establish exact account, device, network, chat, media, support, billing, safety, age-assurance and derived-data fields.
+- [ ] Obtain processor/subprocessor and international-transfer disclosures.
+- [ ] Establish retention, deletion, backup and legal-hold rules.
+- [ ] Verify opt-out implementation and treatment of pre-opt-out data.
+- [ ] Determine which datasets, models, embeddings, safety systems and backups are included in sale assets.
+- [ ] Obtain privacy ombudsman report and court ruling on proposed data transfer.
+
+### Finance and business
+- [ ] Reconcile reported revenue, compute spend, payroll, debt, cash and liabilities against debtor schedules and declarations.
+- [ ] Recover the full Google licence and related transaction agreements if publicly filed.
+- [ ] Establish funding rounds, investor ownership and valuation chronology from filings and reliable sources.
+- [ ] Distinguish cash consideration from other valuable consideration in auction contracts.
+
+### Litigation and safety
+- [ ] Build case-by-case litigation register with court, docket, claims, procedural status and final disposition.
+- [ ] Distinguish allegations, settlements, admissions and judicial findings.
+- [ ] Track teen-safety controls, age assurance, moderation and independent audits.
+- [ ] Identify publicly documented incidents without exposing vulnerable users or reproducing private chat contents.
+
+### User and creator impact
+- [ ] Verify post-sale treatment of accounts, chat history, Characters, subscriptions, public content and creator rights.
+- [ ] Identify export, deletion, portability and account closure routes.
+- [ ] Determine who handles historic privacy requests and complaints after transfer.
+- [ ] Monitor buyer's new policies, operator identity and product changes.
+
+### Corporate control and post-closing
+- [ ] Confirm final sale order and closing notice.
+- [ ] Verify legal entity that owns/operates consumer platform after closing.
+- [ ] Verify Disney asset schedule and exact licence scope.
+- [ ] Confirm backup bidder status and whether any transaction conditions failed.
+- [ ] Monitor regulatory notifications and post-closing privacy compliance.

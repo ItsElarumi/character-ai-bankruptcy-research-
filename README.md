@@ -62,3 +62,8 @@ The docket index now lists Docket 280, a Character Technologies letter respondin
 ### Auction completed — 2 December announcement
 
 Character Technologies announced Smirks and Pangs as successful bidder for the consumer platform for more than $32 million in cash and other consideration, Disney as successful bidder for specified assets for $20 million, and Immersive Holdings as backup bidder for the platform assets. The docket lists the debtor's omnibus sale reply at Docket 294 and Disney's sealed reply at Docket 295. The privacy ombudsman filed a motion to extend at Docket 293. The sales are **not yet court-approved or closed**; the hearing is set for 7–8 December. The company says no under-18 accounts or associated data will transfer to Smirks and Pangs; that is a company representation to test against the final order and implementation. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).
+
+
+### Docket check — 3 December
+
+The docket lists Docket 294 (debtor's omnibus sale reply), Docket 293 (privacy ombudsman's motion to extend), Docket 291 (committee's redacted final discovery-dispute letter), Docket 290 (debtor discovery requests to the states), and Docket 285 (committee's redacted final sale objection). The committee's opposition remains active. Colin Adams' deposition and a discovery hearing are scheduled for 3 December; their outcomes are not yet verified. For the platform price, distinguish Reuters/ElevenFlo's $24.7 million cash figure from the company's “over $32 million in cash and other valuable consideration” description. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).

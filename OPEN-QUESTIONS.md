@@ -235,3 +235,27 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Obtain proposed and entered sale orders, including privacy provisions, releases, injunctions, carve-outs and any stay waiver.
 - [ ] Review Dkt. 279 affidavit, notice exhibit, service list and delivery/retry records; establish the timing and scope of service without assuming email attempts equal unique recipients.
 - [ ] Record actual court rulings and hearing transcripts after 7–8 December; do not treat scheduled events as completed.
+
+
+## Additional priority questions — 3 December 2026
+
+### State objection and data scope
+- [ ] Obtain and review Docket 294 in full, including exhibits, and map the debtor's response paragraph-by-paragraph to Docket 219.
+- [ ] Identify the precise relief requested in Docket 219 and any changes in later filings.
+- [ ] Reconcile the states' account and minor-account figures against the debtor's declarations and actual data schedules.
+- [ ] Identify whether the final platform agreement includes raw chats, metadata, risk scores, moderation records, backups, derived profiles, training corpora, embeddings or model artefacts.
+- [ ] Compare the court's final order with each privacy safeguard requested by the states.
+
+### Notice and service
+- [ ] Retrieve Docket 279, notice exhibit, service list and delivery/retry records.
+- [ ] Determine unique recipients, successful delivery and bounce rates; do not use email-attempt totals as recipient counts.
+- [ ] Compare the notice wording with the transaction motion, privacy disclosures and actual proposed data transfer.
+- [ ] Check whether the court considered late service or notice adequacy and record any ruling.
+
+### Financial reconciliation
+- [ ] Reconcile the $24.7m reported cash component with the company's >$32m cash-and-other-consideration description using Docket 286 and executed agreements.
+- [ ] Identify assumed liabilities, deferred/contingent consideration, transition obligations, escrow and transaction expenses.
+- [ ] Calculate net proceeds available to the estate only after fees, priority claims and closing adjustments are established.
+- [ ] Keep the separate $20m Disney asset transaction distinct from the platform bid.
+
+Detailed work plans: [STATE-OBJECTION-ANALYSIS.md](STATE-OBJECTION-ANALYSIS.md), [NOTICE-AND-SERVICE-AUDIT.md](NOTICE-AND-SERVICE-AUDIT.md), and [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md).

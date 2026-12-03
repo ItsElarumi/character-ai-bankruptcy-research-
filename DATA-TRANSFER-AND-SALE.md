@@ -83,3 +83,14 @@ This list is a research map, not a legal conclusion about which law applies or w
 ---
 
 > **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, Smirks and Pangs Acquisition LLC, Immersive Holdings LLC, or any associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
+
+
+## New primary-document review — 3 December 2026
+
+The public docket index confirms Dkt. 286 (winning/backup bidder notice), Dkt. 293 (privacy ombudsman's motion to extend), Dkt. 294 (debtor omnibus reply), Dkts. 295–296 (Disney sealed reply/declaration) and Dkt. 285 (redacted final creditors' committee objection). The original committee objection was Dkt. 249, filed under seal on 25 November.
+
+The most important new issue is Dkt. 293. It is described only as a Motion to Extend filed by Consumer Privacy Ombudsman Lucy Thomson on 2 December. The accessible docket index does not disclose the request's precise terms or disposition. The report must not be described as filed, late, waived or postponed without reviewing the motion and any order. A sealed report may not appear as an ordinary public filing.
+
+A separate notice-service question arises from Dkt. 279. PPC Land reports that Stretto's affidavit records 37,983,092 initial sale-notice email attempts from 5–30 November, with about 1.7 million retry attempts, while the notice stated an 18 November objection deadline. This does not establish 38 million unique users or successful delivery. The public recipient list is withheld. The notice reportedly did not specifically mention chat content or personal data. Obtain the affidavit, notice exhibit and delivery evidence before evaluating adequacy.
+
+The Disney stalking-horse package and the consumer-platform package must remain distinct. The Disney agreement's asset definition excludes end-user data, inputs/outputs, training data and finished models; the separate platform agreement was designed to cover assets outside the Disney package. The final winning agreements and schedules still require direct review. Full analysis and access limitations: [PRIMARY-DOCUMENT-REVIEW.md](PRIMARY-DOCUMENT-REVIEW.md).

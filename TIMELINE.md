@@ -106,3 +106,21 @@ When adding a later event, include the docket number, filing/entry date, documen
 - **17:00 GMT:** Supplemental declarations deadline under the schedule described by ElevenFlo; not yet reached at the time of this check.
 - **Docket page caution:** It displays 1–25 of 305 entries and a “Docket 305” navigation tab, but the newest numbered filing visible is Docket 297. Do not infer a Docket 305 filing from the entry count or tab label.
 - **7–8 December, 14:30 GMT:** Sale hearing scheduled; no final approval or closing verified.
+
+
+## 2025–2026 platform privacy and sale developments
+
+| Date | Event | Evidence status |
+|---|---|---|
+| 29 Oct 2025 | Character.AI announces ending open-ended AI chat for under-18 users and age-assurance work | Company announcement |
+| 30 Oct 2025 | Company updates training-settings FAQ describing UK/EEA chat-content opt-out | Company disclosure |
+| 11 Mar 2026 | Company updates Training Data Documentation, including user text and interaction data among development sources | Company disclosure |
+| 1 Jul 2026 | Privacy and Regional Disclosures update effective; company says it no longer carries out a particular initial-training processing operation | Company summary; full policy governs |
+| 12 Oct 2026 | Character Technologies files Chapter 11 | Court record |
+| 17 Nov 2026 | Court directs appointment of consumer privacy ombudsman under §332 | Docket 181; court order |
+| 20 Nov 2026 | Coalition of states files sale objection, Docket 219 | Filed objection; allegations/arguments |
+| 24 Nov 2026 | California AG announces 42-AG coalition opposition and publicises data-scope concerns | Official regulator statement; attributed allegations |
+| 1 Dec 2026 | Section 363 auction held | Auction event; distinguish from sale closing |
+| 2 Dec 2026 | Character.AI announces selected winning and backup bidders | Company announcement; closing still subject to approval/conditions |
+| 3 Dec 2026 | Policy/data lifecycle and evidence registers expanded in this research repository | Research project update |
+

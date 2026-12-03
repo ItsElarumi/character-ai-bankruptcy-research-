@@ -126,3 +126,12 @@ Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-in
 - Added the Dkt. 279 service-affidavit issue as a question for further verification. Reported counts are email attempts, not a count of unique users or confirmed deliveries.
 - Added Dkt. 286 winning-bidder notice, Dkt. 294 debtor omnibus reply and sealed Disney filings Dkts. 295–296 to the live docket tracker.
 - Explicitly separated party arguments, secondary reporting, docket metadata and judicial findings.
+
+
+## 3 December 2026 — three focused investigative reports added
+
+- Added [STATE-OBJECTION-ANALYSIS.md](STATE-OBJECTION-ANALYSIS.md), a structured analysis of the 44-page primary Docket 219 PDF hosted by the Minnesota Attorney General. Claims and legal arguments are attributed to the 41-state and D.C. coalition; they are not treated as judicial findings.
+- Added [NOTICE-AND-SERVICE-AUDIT.md](NOTICE-AND-SERVICE-AUDIT.md), recording secondary reporting about Docket 279. It explicitly distinguishes email attempts from unique recipients, successful delivery and user awareness; legal sufficiency remains unresolved.
+- Added [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md), distinguishing Character.AI's “more than $32 million in cash and other valuable consideration” wording from Reuters/ElevenFlo's $24.7 million cash figure. The final agreement and Docket 286 are required to reconcile the components.
+- Updated README, live case tracker, source register and open-questions queue.
+- No new claim of court approval, completed closing, proven statutory violation, or verified unique email-recipient count is made.

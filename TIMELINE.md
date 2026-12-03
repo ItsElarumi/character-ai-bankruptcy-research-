@@ -76,3 +76,22 @@ When adding a later event, include the docket number, filing/entry date, documen
 - **2 December — Docket 289:** Character Technologies noticed a Zoom discovery hearing for 3 December at 11:00 a.m. ET concerning Dockets 274 and 280.
 - **7–8 December:** Sale hearing remains scheduled. Both transactions remain subject to court approval and closing conditions; no final sale order or closing verified.
 - **31 December (anticipated):** Character Technologies' public announcement says it anticipates closing on or about this date; this is an expectation, not a confirmed closing.
+
+
+## 3 December 2026 — new docket entries and scheduled proceedings
+
+- **Docket 297:** Committee certificate of mailing related to Dockets 291 and 292.
+- **Docket 296:** Sealed Disney declaration of Justin Warbrooke, filed 3 December, supporting Disney's Docket 295 reply; four exhibits. (Corrects the earlier entry date recorded as 2 December.)
+- **Docket 294:** Debtor's omnibus reply in support of the sale motion, filed 2 December; two exhibits. Public docket title confirms filing, not its arguments.
+- **Docket 293:** Consumer Privacy Ombudsman's motion to extend; requested relief and disposition not verified.
+- **Docket 292:** Committee motion to file its discovery-dispute letter under seal; hearing listed 7 December.
+- **Docket 291:** Redacted final discovery-dispute letter by the committee.
+- **Docket 290:** Debtor served interrogatories and document requests on the NAAG Client States.
+- **Docket 289:** Zoom discovery hearing scheduled 3 December at 11:00 a.m. ET / 16:00 GMT, concerning Dockets 274 and 280; outcome not yet known at time of check.
+- **Docket 287:** Committee motion to file its sale objection under seal; hearing listed 7 December.
+- **Docket 286:** Debtor filed its notice of winning bidder and backup bidder.
+- **Docket 285:** Redacted final committee objection to the sale motion.
+- **Auction value clarification:** Company announcement says over $32m cash and other valuable consideration; Reuters and ElevenFlo describe $24.7m cash. Do not conflate total consideration with cash price.
+- **3 December, 10:00 a.m. ET / 15:00 GMT:** Colin M. Adams deposition scheduled under Docket 261; occurrence and testimony not verified.
+- **3 December, 11:00 a.m. ET / 16:00 GMT:** Discovery hearing scheduled under Docket 289; outcome not verified.
+- **7–8 December:** Sale hearing scheduled; no final sale approval or closing verified.

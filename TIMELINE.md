@@ -124,3 +124,17 @@ When adding a later event, include the docket number, filing/entry date, documen
 | 2 Dec 2026 | Character.AI announces selected winning and backup bidders | Company announcement; closing still subject to approval/conditions |
 | 3 Dec 2026 | Policy/data lifecycle and evidence registers expanded in this research repository | Research project update |
 
+
+
+## 2–3 December 2026 — Auction outcome and creditor objection
+
+| Date | Event | Evidence status |
+|---|---|---|
+| 2 Dec 2026 | Character.AI announces Smirks and Pangs as successful platform bidder for more than $32m cash and other valuable consideration | Company announcement; subject to court approval and closing |
+| 2 Dec 2026 | Character.AI announces Disney as successful bidder for specified assets for $20m | Company announcement; subject to court approval and closing |
+| 2 Dec 2026 | Character.AI identifies Immersive Holdings as backup bidder for platform assets | Company announcement; conditional backup role |
+| 2 Dec 2026 | Company says user information transfers with platform for continuity and under-18 accounts/associated data will not transfer | Company representation; independent technical verification pending |
+| 3 Dec 2026 | PPC Land reports public version of creditors' committee objection to Disney transaction, originally filed under seal as Docket 249 on 25 Nov | Secondary reporting; obtain and review filed objection, declarations and responses |
+| 7–8 Dec 2026 | Sale hearing scheduled | Scheduled event; no outcome assumed |
+| Around 31 Dec 2026 | Company anticipates transaction closing | Company estimate; not a completed event |
+

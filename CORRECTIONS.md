@@ -135,3 +135,13 @@ Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-in
 - Added [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md), distinguishing Character.AI's “more than $32 million in cash and other valuable consideration” wording from Reuters/ElevenFlo's $24.7 million cash figure. The final agreement and Docket 286 are required to reconcile the components.
 - Updated README, live case tracker, source register and open-questions queue.
 - No new claim of court approval, completed closing, proven statutory violation, or verified unique email-recipient count is made.
+
+
+## 3 December 2026 — four additional procedural workstreams
+
+- Added [OMBUDSMAN-DEADLINE-AND-REPORT-STATUS.md](OMBUDSMAN-DEADLINE-AND-REPORT-STATUS.md), separating the original 3–4 December hearing timetable from the 7–8 December rescheduled timetable and recording Docket 293 without assuming what deadline it concerns or whether relief was granted.
+- Added [OBJECTIONS-AND-PARTY-POSITIONS.md](OBJECTIONS-AND-PARTY-POSITIONS.md), separating state privacy arguments, U.S. Trustee objections, Google's contractual objection, the creditors' committee objection, and debtor/Disney replies.
+- Added [PURCHASE-AGREEMENT-AND-SALE-ORDER-CHECKLIST.md](PURCHASE-AGREEMENT-AND-SALE-ORDER-CHECKLIST.md), a structured checklist for the final contract definitions, data restrictions, excluded assets, releases, sale-order conditions and closing evidence.
+- Added [SALE-HEARING-AND-POST-HEARING-TRACKER.md](SALE-HEARING-AND-POST-HEARING-TRACKER.md), distinguishing auction completion, court approval, entered orders, closing and verified implementation.
+- Updated README, live case tracker, source register and open-questions queue.
+- The CPO report, full Docket 285/Exhibit A, Docket 286/Exhibit A, operative purchase agreements and final sale orders remain outstanding primary-document retrieval tasks. No court approval or closing is asserted.

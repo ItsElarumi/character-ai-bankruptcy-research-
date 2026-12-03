@@ -135,3 +135,14 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Compare the company's under-18 exclusion statement with the actual sale order, schedules, data definitions, user notice and operational controls.
 - [ ] Track the 7–8 December sale hearing and confirm whether the court approves, modifies, rejects or adjourns either transaction.
 - [ ] Verify actual closing rather than relying on the anticipated 31 December date.
+
+
+## Immediate follow-up — 3 December, after 10:34 GMT
+
+- [ ] After 15:00 GMT, check whether Colin M. Adams' deposition under Docket 261 occurred; look for a transcript, declaration, minute entry or later filing.
+- [ ] After 16:00 GMT, check the outcome of the Docket 289 virtual discovery hearing on Dockets 274 and 280; locate any minute entry or order.
+- [ ] After 17:00 GMT, check for supplemental declarations due at noon ET and identify the filer(s), subject and exhibits.
+- [ ] Obtain Docket 293's Motion to Extend through Stretto/PACER or another public copy; identify exactly what deadline/obligation is being extended and the requested duration/reasons.
+- [ ] Check whether an order has granted or denied Docket 293; do not assume the ombudsman report deadline moved.
+- [ ] Refresh the docket after the current first page; determine whether any new numbered entries after Docket 297 appear. The page's “305 entries” count is not a docket number.
+- [ ] Prepare for the 7–8 December sale hearing; obtain the court's final sale order(s), privacy conditions, and any rulings on Dockets 285, 287, 292 and 293.

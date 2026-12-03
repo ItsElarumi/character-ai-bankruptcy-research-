@@ -197,3 +197,36 @@ Docket 293's index entry confirms a 2 December Motion to Extend filed by Lucy L.
 - [PPC Land, 17 Nov 2026 — privacy ombudsman appointment](https://ppc.land/character-ai-faces-a-privacy-ombudsman-before-its-users-data-can-be-sold/) — secondary account of Dkts. 181–182 and report/redaction process.
 - [DataPacts case record](https://datapacts.com/cases/character-ai/) — independent secondary research reference checked 3 Dec 2026; use as a lead, not a substitute for the filed contracts.
 - [Primary-document review](PRIMARY-DOCUMENT-REVIEW.md) — status of each filing, evidence limits and follow-up checklist.
+
+
+## Additional primary and secondary sources — 3 December 2026
+
+12. **Coalition of States, Docket 219 — full 44-page objection (20 November 2026).**  
+    https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf  
+    Primary pleading. The coalition's account numbers, data descriptions, COPPA analysis and requested relief are allegations and legal arguments, not findings.
+
+13. **Character.AI — successful completion of Section 363 auction (2 December 2026).**  
+    https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/  
+    Primary company announcement. It describes the platform bid as more than $32 million in cash and other valuable consideration, identifies Disney's $20 million specified-asset bid, names Immersive Holdings as backup bidder, and states that court approval and customary closing conditions remain.
+
+14. **Reuters — Character.AI to sell app and ongoing business for $24.7 million cash (2 December 2026).**  
+    https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/  
+    Secondary reporting of the cash component. Reconcile against Docket 286 and the executed platform agreement; do not equate this cash figure with total consideration.
+
+15. **ElevenFlo — Character Technologies bankruptcy docket and case summary.**  
+    https://elevenflo.com/cases/character-technologies-inc-20283  
+    Secondary docket index and case summary. Useful for discovery; primary filings and signed orders control.
+
+16. **PPC Land — sale notice email-service reporting (3 December 2026).**  
+    https://ppc.land/character-ai-sent-38-million-sale-emails-some-after-the-objection-deadline/  
+    Secondary report on Docket 279. Reported counts are email attempts, not verified unique recipients or successful deliveries.
+
+17. **PPC Land — public creditors' committee objection to Disney transaction (3 December 2026).**  
+    https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/  
+    Secondary reporting on Docket 285, the redacted final objection related to Docket 249. Attribute valuation, releases and process arguments to the committee.
+
+18. **Crowell & Moring — privacy ombudsman appointment analysis (24 November 2026).**  
+    https://www.crowell.com/en/insights/client-alerts/ambiguous-privacy-policy-compels-judge-to-appoint-privacy-ombudsman-in-characterai-bankruptcy  
+    Secondary legal analysis of the privacy-policy ambiguity and ombudsman appointment. It is not the ombudsman's report or a court opinion.
+
+See [STATE-OBJECTION-ANALYSIS.md](STATE-OBJECTION-ANALYSIS.md), [NOTICE-AND-SERVICE-AUDIT.md](NOTICE-AND-SERVICE-AUDIT.md), and [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md) for the corresponding research assessments.

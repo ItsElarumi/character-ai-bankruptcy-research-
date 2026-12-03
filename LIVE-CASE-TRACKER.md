@@ -84,3 +84,13 @@ The docket index is available at [ElevenFlo](https://elevenflo.com/cases/charact
 **Notice-service issue:** Dkt. 279 is a Stretto affidavit of service. PPC Land reports 37,983,092 initial email attempts from 5–30 November and approximately 1.7 million retry attempts; the notice stated an 18 November objection deadline. This is a count of email attempts, not verified unique recipients or successful deliveries. The public recipient list is withheld. Review the affidavit and notice exhibit before drawing legal conclusions. [PPC Land report](https://ppc.land/character-ai-sent-38-million-sale-emails-some-after-the-objection-deadline/).
 
 See [PRIMARY-DOCUMENT-REVIEW.md](PRIMARY-DOCUMENT-REVIEW.md) for the document-by-document evidence assessment and access limitations.
+
+
+## Additional investigative reports — 3 December 2026
+
+Three focused reports have been added:
+- [STATE-OBJECTION-ANALYSIS.md](STATE-OBJECTION-ANALYSIS.md) analyses the 44-page Docket 219 coalition objection, including its claims about children's information, privacy law and model/data transfer. All allegations remain attributed to the states.
+- [NOTICE-AND-SERVICE-AUDIT.md](NOTICE-AND-SERVICE-AUDIT.md) examines Docket 279 and reported email-attempt counts. It distinguishes attempts from unique recipients, successful delivery and proof of user awareness.
+- [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md) separates the company's >$32m “cash and other valuable consideration” description from the $24.7m cash figure reported by Reuters and ElevenFlo.
+
+The next procedural milestones remain the 7–8 December sale hearing and subsequent entry of any sale orders. No court approval or closing is asserted in this update.

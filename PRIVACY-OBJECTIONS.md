@@ -100,3 +100,14 @@ According to the report, the committee argues that the $20 million Disney transa
 The committee reportedly joins or incorporates certain state objections. Do not collapse the committee's valuation and releases arguments into the states' data-protection arguments. Review the public Docket 249 objection, declaration, supporting exhibits, debtor and Disney responses, and the court's eventual ruling.
 
 Source: https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/
+
+
+## Ombudsman report status and notice-service issue — 3 December 2026
+
+The public docket index lists **Dkt. 293**, a Motion to Extend filed 2 December by Consumer Privacy Ombudsman Lucy L. Thomson. The index does not disclose the motion's precise request or any disposition. This is evidence that an extension was requested, not proof that the court granted it or that the report was not completed. Obtain Dkt. 293 and any order; also check for a sealed report or service notice. The report should not be characterised as public, late or waived without that evidence.
+
+The public docket index also lists Dkt. 285, the redacted final committee sale objection, related to sealed Dkt. 249. Its full substantive text and Exhibit A were not accessible in the source view used for this update. The committee's arguments must be attributed based on the filing and secondary reporting, not treated as findings.
+
+Dkt. 279 is a Stretto affidavit of service. PPC Land reports 37,983,092 initial email attempts from 5–30 November, with approximately 1.7 million reattempts, although the notice carried an 18 November objection deadline. These figures are email attempts, not verified unique people or successful deliveries. The public recipient list is withheld. The notice reportedly did not mention user chats or personal data. This creates a question about timing, notice content and user awareness; it does not alone prove legally inadequate notice.
+
+See [PRIMARY-DOCUMENT-REVIEW.md](PRIMARY-DOCUMENT-REVIEW.md) for the full evidence classification and document checklist.

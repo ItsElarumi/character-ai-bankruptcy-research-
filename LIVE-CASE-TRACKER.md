@@ -94,3 +94,13 @@ Three focused reports have been added:
 - [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md) separates the company's >$32m “cash and other valuable consideration” description from the $24.7m cash figure reported by Reuters and ElevenFlo.
 
 The next procedural milestones remain the 7–8 December sale hearing and subsequent entry of any sale orders. No court approval or closing is asserted in this update.
+
+
+## Further procedural workstreams — 3 December 2026
+
+- [OMBUDSMAN-DEADLINE-AND-REPORT-STATUS.md](OMBUDSMAN-DEADLINE-AND-REPORT-STATUS.md) records the Docket 181–182 appointment, Docket 269 hearing rescheduling and Docket 293 motion metadata. The motion's requested relief and disposition remain unverified.
+- [OBJECTIONS-AND-PARTY-POSITIONS.md](OBJECTIONS-AND-PARTY-POSITIONS.md) separates the positions of the states, U.S. Trustee, Google, creditors' committee, debtor and Disney.
+- [PURCHASE-AGREEMENT-AND-SALE-ORDER-CHECKLIST.md](PURCHASE-AGREEMENT-AND-SALE-ORDER-CHECKLIST.md) sets out the contract and order terms needed to verify data scope, use restrictions, exclusions, liabilities and closing.
+- [SALE-HEARING-AND-POST-HEARING-TRACKER.md](SALE-HEARING-AND-POST-HEARING-TRACKER.md) records the 7–8 December hearing as scheduled and supplies status labels to distinguish auction, approval, closing and implementation.
+
+The CPO report is not confirmed as publicly filed in the materials reviewed. Docket 293 is a motion to extend; do not infer its subject or outcome from the docket title alone.

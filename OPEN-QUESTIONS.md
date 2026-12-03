@@ -222,3 +222,16 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Verify each complaint, motion, order, settlement and appeal.
 - [ ] Track AG, FTC and privacy regulator proceedings and public statements.
 - [ ] Record the actual result of the 2 December state Rule 30(b)(6) examination, if testimony occurred and is accessible.
+
+
+## Priority document retrieval — 3 December 2026
+- [ ] Obtain and analyse Dkt. 293, the ombudsman's Motion to Extend, and any order ruling on it.
+- [ ] Determine whether the ombudsman's report was filed under seal, served on authorized parties or made public in redacted form.
+- [ ] Obtain Dkt. 285 redacted final committee objection and Exhibit A; compare its public text with the relief sought in Dkt. 249.
+- [ ] Read Dkt. 294 and both exhibits; separate debtor responses from the committee's allegations.
+- [ ] Obtain Dkts. 295–296 if redacted/public versions become available.
+- [ ] Obtain Dkt. 286 and Exhibit A; reconcile announced platform consideration with cash and assumed liabilities.
+- [ ] Obtain final executed platform and Disney purchase agreements, all schedules and amendments.
+- [ ] Obtain proposed and entered sale orders, including privacy provisions, releases, injunctions, carve-outs and any stay waiver.
+- [ ] Review Dkt. 279 affidavit, notice exhibit, service list and delivery/retry records; establish the timing and scope of service without assuming email attempts equal unique recipients.
+- [ ] Record actual court rulings and hearing transcripts after 7–8 December; do not treat scheduled events as completed.

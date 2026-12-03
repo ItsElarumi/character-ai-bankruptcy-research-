@@ -265,3 +265,16 @@ No outcome, testimony, transcript or order from these events is asserted in this
 The current company announcement and the debtor's Docket 269 schedule state that the sale hearing is set for **7–8 December 2026 at 9:30 a.m. ET (14:30 GMT)**. The earlier dates of 3–4 December are superseded. The transactions remain subject to court approval and closing conditions; no final sale order or closing is established by this docket recheck.
 
 Sources checked 3 December 2026: [ElevenFlo live docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo case analysis and schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/).
+
+
+## 3 December 2026 — auction result and creditors' committee objection
+
+Character.AI's 2 December announcement states that the auction concluded with Smirks and Pangs Acquisition LLC selected for the consumer platform, Disney selected for specified assets, and Immersive Holdings LLC selected as backup bidder for the platform assets. The company described the platform bid as more than $32 million in cash and other valuable consideration and the Disney transaction as $20 million. It said user information would transfer with the platform to preserve continuity, and that under-18 accounts and associated data would not transfer to Smirks and Pangs. Both transactions remain subject to court approval and customary closing conditions; the company anticipated closing around 31 December.
+
+This changes the procedural status: the auction result is now announced, so older statements saying the auction outcome is unknown must not be reused. It does **not** establish that the sale orders have been entered or that either transaction has closed.
+
+On 3 December, PPC Land reported that the Official Committee of Unsecured Creditors' public objection to the Disney transaction was filed after a sealed objection at Docket 249 on 25 November. The committee reportedly argues that the estate's $20 million consideration is inadequate relative to the employee compensation and retention budget associated with approximately 66 hires, and challenges releases and the process. Attribute those arguments to the committee and check the public filing and court responses. [PPC Land report](https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/).
+
+The sale hearing is scheduled for 7–8 December according to the company's announcement. The company anticipated closing around 31 December; this is an estimate, not confirmation.
+
+Primary source: https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/

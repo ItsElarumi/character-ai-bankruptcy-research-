@@ -119,3 +119,19 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Test the under-18 data exclusion against the UK parent's Docket 281 letter: what age/identity signals are used, how accounts are classified, and how mixed/parental data, derived datasets, model training and chat records are treated.
 - [ ] Obtain and compare the final sale order(s) and schedules at the 7–8 December hearing; check for privacy carve-outs, regulatory enforcement rights, deletion/opt-out obligations, notice, and treatment of trained models.
 - [ ] Verify actual closing; do not treat the anticipated 31 December date as completion.
+
+
+## 3 December docket verification tasks
+
+- [ ] Retrieve Docket 294 and both exhibits; map the debtor's responses to each objection, especially Dockets 219, 224, 232, 249 and 254.
+- [ ] Retrieve Docket 293 and any resulting order; establish precisely what extension the ombudsman requested, why, and whether granted.
+- [ ] Retrieve Docket 285's redacted final objection and exhibit; summarise the committee's arguments and requested relief.
+- [ ] Retrieve Docket 286's winning-bidder notice and purchase agreements to reconcile the $24.7m cash amount with the company's “over $32m cash and other valuable consideration” figure.
+- [ ] Verify whether Colin Adams' 3 December 10:00 a.m. ET deposition occurred and locate transcript/declaration.
+- [ ] Verify outcome of Docket 289 discovery hearing scheduled for 3 December 11:00 a.m. ET; inspect any minute entry or order and the status of Dockets 274, 280 and 291.
+- [ ] Check whether the committee's Docket 287 and Docket 292 motions to seal are granted and whether any additional redacted filings appear.
+- [ ] Review the sealed Docket 295 reply and Docket 296 declaration if unsealed or summarised in public orders.
+- [ ] Verify any ruling on Docket 293 and obtain the ombudsman's report or revised deadline.
+- [ ] Compare the company's under-18 exclusion statement with the actual sale order, schedules, data definitions, user notice and operational controls.
+- [ ] Track the 7–8 December sale hearing and confirm whether the court approves, modifies, rejects or adjourns either transaction.
+- [ ] Verify actual closing rather than relying on the anticipated 31 December date.

@@ -71,3 +71,7 @@ Submit a correction or source suggestion through a GitHub issue or pull request.
 ---
 
 > **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, Smirks and Pangs Acquisition LLC, Immersive Holdings LLC, or any associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
+
+
+### Primary-document analysis
+- [Primary-document review: committee objection, privacy ombudsman and sale agreements](PRIMARY-DOCUMENT-REVIEW.md)

@@ -184,3 +184,41 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Verify Disney asset schedule and exact licence scope.
 - [ ] Confirm backup bidder status and whether any transaction conditions failed.
 - [ ] Monitor regulatory notifications and post-closing privacy compliance.
+
+
+## New priority queue — 3 December 2026
+
+### Auction, sale approval and closing
+- [ ] Obtain the filed auction results notice and final executed platform and Disney purchase agreements.
+- [ ] Obtain the complete public version of Docket 249 and its declaration; compare with sealed filing where lawful/public.
+- [ ] Review debtor, Disney and committee responses to Docket 249.
+- [ ] Obtain the privacy ombudsman's report and any court findings.
+- [ ] Record the 7–8 December hearing transcript and entered sale orders.
+- [ ] Confirm whether any stay, appeal, regulatory condition or closing condition delays either transaction.
+- [ ] Verify closing date, consideration paid and legal entity taking ownership.
+
+### Financial
+- [ ] Reconcile the company's >$32m headline platform bid with the reported $24.7m cash component and all non-cash/assumed obligations.
+- [ ] Verify reported monthly advertising revenue and operating losses against debtor declarations and monthly operating reports.
+- [ ] Review the Disney committee objection's valuation analysis and releases arguments.
+- [ ] Reconstruct the 2024 Google licence and talent arrangement from contracts and accounting evidence.
+- [ ] Build a creditor/claims and asset/liability schedule.
+
+### User data
+- [ ] Review exact data definitions and exclusions in the platform asset agreement.
+- [ ] Determine whether data transfer includes backups, logs, moderation records, support tickets, derived profiles, embeddings, model artefacts or only service records.
+- [ ] Verify under-18 account and associated-data exclusion mechanism.
+- [ ] Establish opt-out, deletion, retention and data-subject request continuity.
+- [ ] Confirm post-closing controller and permitted processing purposes.
+
+### Product and user impact
+- [ ] Archive current and post-sale terms, privacy notices and safety policies.
+- [ ] Confirm subscription, refund and cancellation arrangements.
+- [ ] Test user export, deletion, account access and creator-content controls using authorised test accounts.
+- [ ] Monitor changes to Characters, chats, search, recommendations, moderation and age assurance.
+
+### Litigation and regulation
+- [ ] Search federal and state court dockets for all material Character Technologies matters.
+- [ ] Verify each complaint, motion, order, settlement and appeal.
+- [ ] Track AG, FTC and privacy regulator proceedings and public statements.
+- [ ] Record the actual result of the 2 December state Rule 30(b)(6) examination, if testimony occurred and is accessible.

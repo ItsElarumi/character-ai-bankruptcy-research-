@@ -1,6 +1,8 @@
-# Character.AI Bankruptcy Research
+# Character.AI: Platform History, Data Practices and Chapter 11 Research
 
-**Research snapshot:** 2 December 2026  
+> **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, or any of their associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
+
+**Research snapshot:** 3 December 2026  
 **Proceeding:** *In re Character Technologies, Inc.*, Case No. 26-11603 (BLS)  
 **Court:** U.S. Bankruptcy Court for the District of Delaware
 
@@ -9,6 +11,7 @@ Independent, evidence-led public-interest research into Character Technologies, 
 ## Start here
 
 - [Full research report](REPORT.md)
+- [Platform history, ownership, data practices and decline](PLATFORM-DOSSIER.md)
 - [Post-auction and privacy update](POST-AUCTION-UPDATE.md)
 - [Privacy and regulatory objections](PRIVACY-OBJECTIONS.md)
 - [Chronology](TIMELINE.md)
@@ -72,3 +75,8 @@ The docket lists Docket 294 (debtor's omnibus sale reply), Docket 293 (privacy o
 ### Live check — 3 December, 10:34 GMT
 
 The opened docket listing's newest visible numbered filing is Docket 297. Its “305 entries” count and “Docket 305” navigation label should not be mistaken for a filed Docket 305. The privacy ombudsman's Docket 293 Motion to Extend is confirmed as filed, but its text and any ruling remain unavailable in this check. Colin Adams' deposition (15:00 GMT), the discovery hearing (16:00 GMT), and supplemental declarations deadline (17:00 GMT) were still upcoming at check time. The sale hearing remains 7–8 December. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).
+
+
+---
+
+> **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, or any of their associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.

@@ -80,3 +80,12 @@ This research does not conclude that any proposed transfer is lawful or unlawful
 - [PPC Land — privacy ombudsman appointment](https://ppc.land/character-ais-planned-data-sale-gets-a-650-an-hour-privacy-ombudsman/)
 - [PPC Land — U.S. Trustee objection](https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/)
 - [ElevenFlo docket index](https://elevenflo.com/cases/character-technologies-inc-20283)
+
+
+## 3 December 2026 — Additional public statement by California AG
+
+On 24 November 2026, California Attorney General Rob Bonta stated that a bipartisan coalition of 42 attorneys general opposed the proposed asset sale. The release described the proposed transfer as involving chat histories of more than 21 million U.S. accounts, including more than 2.1 million accounts registered to minors, and listed possible IP addresses, metadata, sensitive chat topics and risk scores. These are the coalition's figures and allegations. They should not be presented as independently audited counts or court findings.
+
+The coalition argued that the proposed buyer terms did not adequately constrain use, deletion, onward transfer or resale of personal information. These are legal arguments in opposition; the final agreement, any amendments, the ombudsman's report and the court's sale order determine what safeguards are actually imposed.
+
+Source: https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns

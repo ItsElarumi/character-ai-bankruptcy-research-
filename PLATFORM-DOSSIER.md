@@ -374,3 +374,24 @@ See [SOURCES.md](SOURCES.md) for the wider docket and source register, [TIMELINE
 ---
 
 > **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, or any of their associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
+
+
+## 13. Expanded companion investigations
+
+The following documents expand the main dossier into separate evidence registers:
+
+- [Policy and data-practices change tracker](POLICY-TRACKER.md): public policy snapshots, opt-out changes, training disclosures and unresolved version history.
+- [Claim versus evidence register](CLAIM-VS-EVIDENCE.md): prevents allegations, company statements, reported figures and court findings from being conflated.
+- [Data lifecycle](DATA-LIFECYCLE.md): collection, generation, storage, safety processing, training, deletion and potential transfer.
+- [People and organisations](PEOPLE-AND-COMPANIES.md): founders, leadership, debtor, Google, Disney, platform bidders, regulators and court actors.
+- [About this investigation](ABOUT-THIS-INVESTIGATION.md): independence, scope, editorial standards and corrections.
+
+### Additional state objection
+
+On 24 November 2026, California's Attorney General said a bipartisan coalition of 42 attorneys general opposed the proposed sale and described a proposed transfer involving private chat histories associated with more than 21 million U.S. accounts, including more than 2.1 million registered to minors. The release also identifies possible sensitive topics, IP addresses, metadata and risk scores. These are the coalition's allegations and characterisations, not independently audited account counts or judicial findings. The states argued that the proposed terms lacked sufficient restrictions on buyer use and onward transfer. See the [California Attorney General release](https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns) and [Docket 219](https://www.ag.state.mn.us/Office/Communications/2026/docs/11603_Character-AI_Filing.pdf).
+
+The earlier additional stalking-horse agreement associated with Smirks and Pangs was reported as a $10 million bid for the app, models and user data. This was a stalking-horse transaction designation, not the final auction result. The auction announcement later described more than $32 million in cash and other valuable consideration, while Reuters reported a $24.7 million cash component. Do not conflate these figures or describe the $10 million stalking-horse figure as the final sale price.
+
+### Research limitation
+
+The full operative privacy policy versions, data-processing agreements, complete transaction schedules, privacy ombudsman's report and final sale order remain necessary to answer the most important questions about precise data scope, legal basis, buyer restrictions, onward transfer and post-closing controller responsibilities.

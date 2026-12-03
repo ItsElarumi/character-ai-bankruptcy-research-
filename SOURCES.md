@@ -181,3 +181,19 @@ Docket 293's index entry confirms a 2 December Motion to Extend filed by Lucy L.
 - PPC Land, **Disney's $20m Character.ai deal faces objection from the company's creditors** (3 December 2026): https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/ — secondary reporting on the public version of the Official Committee of Unsecured Creditors' objection, Docket 249; verify all details against the filed objection and attachments.
 - PPC Land, **Character.ai faces 35 states' data questions on December 2, not November 30** (1 December 2026): https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/ — secondary reporting on amended Rule 30(b)(6) deposition notice, Docket 273; the notice lists topics, not testimony answers.
 - Character.AI, **Chapter 11 Update and Transaction Notice** (5 November 2026): https://blog.character.ai/chapter-11-update-and-transaction-notice/ — primary transaction notice and sale process description.
+
+
+## Primary docket review — 3 December 2026
+
+- [ElevenFlo public docket index for Case 26-11603](https://elevenflo.com/cases/character-technologies-inc-20283/docket) — public index reviewed through Dkt. 297; entry titles and dates for Dkts. 285–297.
+- Dkt. 249 — original Official Committee of Unsecured Creditors sale objection, filed under seal 25 Nov 2026.
+- Dkt. 285 — redacted final committee sale objection, filed 2 Dec 2026, with Exhibit A.
+- Dkt. 286 — notice of winning bidder and backup bidder, filed 2 Dec 2026, with Exhibit A.
+- Dkt. 293 — Consumer Privacy Ombudsman's Motion to Extend, filed 2 Dec 2026. Exact relief and disposition not verified from the public docket index.
+- Dkt. 294 — debtor omnibus reply in support of sale, filed 2 Dec 2026, including responses to objections Dkts. 219, 232, 249 and 254.
+- Dkts. 295–296 — Disney omnibus reply and supporting declaration, listed as sealed on 2–3 Dec 2026.
+- Dkt. 279 — Stretto affidavit of service of sale notice, filed 1 Dec 2026; reporting on its contents: https://ppc.land/character-ai-sent-38-million-sale-emails-some-after-the-objection-deadline/.
+- [PPC Land, 3 Dec 2026 — committee objection to Disney transaction](https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/) — secondary reporting; attribute claims to the committee until Dkt. 285 and exhibits are read.
+- [PPC Land, 17 Nov 2026 — privacy ombudsman appointment](https://ppc.land/character-ai-faces-a-privacy-ombudsman-before-its-users-data-can-be-sold/) — secondary account of Dkts. 181–182 and report/redaction process.
+- [DataPacts case record](https://datapacts.com/cases/character-ai/) — independent secondary research reference checked 3 Dec 2026; use as a lead, not a substitute for the filed contracts.
+- [Primary-document review](PRIMARY-DOCUMENT-REVIEW.md) — status of each filing, evidence limits and follow-up checklist.

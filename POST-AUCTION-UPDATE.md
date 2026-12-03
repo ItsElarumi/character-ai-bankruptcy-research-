@@ -238,3 +238,30 @@ The company announced Disney's successful bid for specified assets, including a 
 The public docket titles establish filing dates and identities, not the substance of documents that have not been retrieved. Docket 294's arguments, Docket 293's requested extension and grounds, the sealed Disney filings, and the discovery dispute's merits remain unverified. The company's under-18 exclusion statement remains a company representation that must be tested against the purchase agreement, proposed sale order, privacy ombudsman's work, and implementation. The sale hearing remains scheduled for 7–8 December 2026; final court approval and closing have not been verified.
 
 Sources checked 3 December 2026: [ElevenFlo docket entries 285–297](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo case overview and auction summary](https://elevenflo.com/cases/character-technologies-inc-20283); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [Reuters on $24.7 million cash price](https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/).
+
+
+## Live docket recheck — 3 December 2026, 10:34 GMT
+
+### Latest visible docket entry
+
+The live ElevenFlo docket page currently displays **1–25 of 305 entries** and its newest visible numbered filing is **Docket 297**, a certificate of mailing filed 3 December by the Official Committee of Unsecured Creditors, relating to Dockets 291 and 292. The page navigation includes a “Docket 305” tab, but that label is not evidence that a numbered Docket 305 has been filed. Do not confuse the interface's 305-entry count/tab with the docket number of the latest filing. The newest numbered filing currently visible in the opened docket listing is Docket 297; no Dockets 298–305 were visible in the retrieved first page or returned by exact-number searches in this check.
+
+### Docket 293 — privacy ombudsman's motion
+
+The docket confirms that Lucy L. Thomson, Consumer Privacy Ombudsman, filed a “Motion to Extend” on 2 December. The public docket index does not identify the deadline or obligation she seeks to extend. The filing link led to a filing-access page; the motion text was not accessible in this check. No order granting the motion was identified. Therefore, do not state that the ombudsman's report deadline has changed or that an extension was granted.
+
+### Today's scheduled matters — not yet held at check time
+
+As of 10:34 GMT on 3 December, the following scheduled times were still in the future:
+
+- **15:00 GMT / 10:00 a.m. ET:** Colin M. Adams deposition, individually and as Character Technologies' Rule 30(b)(6) designee, under Docket 261.
+- **16:00 GMT / 11:00 a.m. ET:** Virtual discovery hearing under Docket 289, concerning Dockets 274 and 280.
+- **17:00 GMT / noon ET:** Deadline for supplemental declarations under the schedule described by ElevenFlo's case analysis.
+
+No outcome, testimony, transcript or order from these events is asserted in this update. Recheck after the scheduled times and look for minutes, transcripts, orders or new docket entries.
+
+### Sale hearing
+
+The current company announcement and the debtor's Docket 269 schedule state that the sale hearing is set for **7–8 December 2026 at 9:30 a.m. ET (14:30 GMT)**. The earlier dates of 3–4 December are superseded. The transactions remain subject to court approval and closing conditions; no final sale order or closing is established by this docket recheck.
+
+Sources checked 3 December 2026: [ElevenFlo live docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo case analysis and schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/).

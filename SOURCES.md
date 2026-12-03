@@ -116,3 +116,13 @@ For every new document, add its title, docket number, filing or entry date, dire
 - [ElevenFlo — case analysis](https://elevenflo.com/cases/character-technologies-inc-20283/analysis) — secondary procedural summary and sale schedule.
 
 Docket index titles confirm filing identities and dates, not the substantive content of filings not downloaded. Docket 295–296 are listed as sealed. The underlying Docket 286 notice and Docket 294 reply were not downloaded for this update.
+
+
+## Docket and auction verification — 3 December 2026
+
+- [ElevenFlo — docket entries 285–297](https://elevenflo.com/cases/character-technologies-inc-20283/docket) — secondary docket index; lists Docket 294 debtor omnibus sale reply, Docket 293 ombudsman motion to extend, Docket 291 redacted discovery-dispute letter, Docket 290 discovery requests to states, Docket 289 scheduled discovery hearing, Docket 287 motion to seal sale objection, Docket 286 winning-bidder notice, Docket 285 committee sale objection, Docket 296 sealed Disney declaration filed 3 December, and Docket 297 certificate of mailing.
+- [ElevenFlo — case overview](https://elevenflo.com/cases/character-technologies-inc-20283) — identifies Smirks and Pangs as platform auction winner at $24.7 million; links Docket 286.
+- [Character.ai — auction announcement (2 December)](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/) — company's description of over $32 million in cash and other valuable consideration for the platform assets; also states Disney's $20 million bid and that transactions remain subject to court approval.
+- [Reuters — Character.ai to sell app and ongoing business for $24.7 million cash (2 December)](https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/) — reports $24.7 million cash component for platform sale and $20 million Disney technology licence.
+
+Docket index titles do not establish the substance of filings not downloaded. Dockets 293 and 294 were not available as full text through the public viewer during this update. Docket 295 and Docket 296 are marked sealed.

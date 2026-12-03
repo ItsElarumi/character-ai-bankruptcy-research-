@@ -89,3 +89,14 @@ On 24 November 2026, California Attorney General Rob Bonta stated that a biparti
 The coalition argued that the proposed buyer terms did not adequately constrain use, deletion, onward transfer or resale of personal information. These are legal arguments in opposition; the final agreement, any amendments, the ombudsman's report and the court's sale order determine what safeguards are actually imposed.
 
 Source: https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns
+
+
+## 3 December 2026 — separate creditors' committee objection to Disney transaction
+
+PPC Land reported on 3 December that the Official Committee of Unsecured Creditors' public objection to the Disney transaction had been filed, following a sealed filing on 25 November at Docket 249. This is distinct from the state coalition's privacy objections and should be tracked separately.
+
+According to the report, the committee argues that the $20 million Disney transaction is inadequately valued when compared with Disney's projected compensation and retention costs for approximately 66 former Character.AI employees, and challenges the releases and the process by which the transaction was approved. The report describes Disney's estimate as approximately $180 million over three years. These are the committee's arguments and reported figures, not findings by the bankruptcy court.
+
+The committee reportedly joins or incorporates certain state objections. Do not collapse the committee's valuation and releases arguments into the states' data-protection arguments. Review the public Docket 249 objection, declaration, supporting exhibits, debtor and Disney responses, and the court's eventual ruling.
+
+Source: https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/

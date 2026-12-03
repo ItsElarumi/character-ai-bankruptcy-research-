@@ -126,3 +126,12 @@ Docket index titles confirm filing identities and dates, not the substantive con
 - [Reuters — Character.ai to sell app and ongoing business for $24.7 million cash (2 December)](https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/) — reports $24.7 million cash component for platform sale and $20 million Disney technology licence.
 
 Docket index titles do not establish the substance of filings not downloaded. Dockets 293 and 294 were not available as full text through the public viewer during this update. Docket 295 and Docket 296 are marked sealed.
+
+
+## Live docket recheck — 3 December 2026, 10:34 GMT
+
+- [ElevenFlo live docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket) — opened directly. Displays 1–25 of 305 entries; newest numbered filing visible is Docket 297 (certificate of mailing). The “Docket 305” tab is a navigation label and should not be treated as a filing number.
+- [ElevenFlo case analysis](https://elevenflo.com/cases/character-technologies-inc-20283/analysis) — schedule: Colin M. Adams deposition 10:00 a.m. ET on 3 December; supplemental declarations due noon ET; discovery hearing at 11:00 a.m. ET under Docket 289; sale hearing 7–8 December at 9:30 a.m. ET.
+- [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/) — states the sale hearing is 7–8 December and transactions remain subject to court approval and closing conditions.
+
+Docket 293's index entry confirms a 2 December Motion to Extend filed by Lucy L. Thomson. The filing-access page did not provide the motion text; no extension order was identified. Scheduled events were still in the future at the time of this check.

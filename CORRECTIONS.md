@@ -76,3 +76,14 @@ The company's announcement states that no accounts of users under 18, or associa
 Both transactions remain subject to court approval and closing conditions. The company anticipates closing on or about 31 December 2026; this is not a completed closing.
 
 Sources: [Company auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [docket entries](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [PPC Land report on Docket 281](https://ppc.land/uk-parent-asks-character-ai-judge-to-protect-15-year-old-sons-chats-in-sale/).
+
+
+## 3 December 2026 — cash amount, Docket 296 date and docket status
+
+- Clarify platform consideration: Character Technologies' 2 December announcement says “over $32 million in cash and other valuable consideration.” Reuters and ElevenFlo report $24.7 million in cash. These may describe total consideration versus the cash component; do not describe the $32m+ figure as cash-only.
+- Correct Docket 296's filing date: the current docket index lists the sealed Justin Warbrooke declaration as filed 3 December, not 2 December. Docket 297 is a 3 December certificate of mailing.
+- Current docket listing confirms Docket 294 is the debtor's omnibus reply, Docket 293 the consumer privacy ombudsman's motion to extend, Docket 291 the committee's redacted final discovery-dispute letter, Docket 290 the debtor's discovery requests to the states, Docket 289 the discovery hearing notice, Docket 287 the committee's motion to seal its sale objection, Docket 286 the winning-bidder notice, and Docket 285 the committee's redacted final sale objection.
+- Docket 289 schedules a discovery hearing for 3 December at 11:00 a.m. ET (16:00 GMT). Docket 261 schedules Colin Adams' deposition at 10:00 a.m. ET (15:00 GMT). At the time of this check, neither scheduled event had yet occurred; no outcome is asserted.
+- Docket 293's title does not reveal what extension is sought or whether it is granted. No new report deadline is stated until the motion and any order are examined.
+
+Sources: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [Reuters](https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/).

@@ -45,3 +45,19 @@ This repository is a dated research snapshot as of **2 December 2026**. It is no
 ## Responsible research
 
 Do not reproduce private user conversations, account identifiers, personal contact details, or other sensitive information. Do not speculate about the identity, age, or vulnerability of individual users. Attribute allegations accurately. Correct material errors transparently and preserve the historical record of substantive changes.
+
+## Expanded platform-history research method — 3 December 2026
+
+The repository now covers both the bankruptcy case and the platform's history, operator, product design, data practices, safety changes, legal controversies, commercial strategy and decline.
+
+For platform and data claims:
+1. Prefer the company's own dated policy, help-centre and announcement documents for what the company says it collects, uses, retains or changes.
+2. Treat a policy summary as a summary, not a substitute for the full operative privacy policy, terms, regional disclosures or cookie notice.
+3. Distinguish collection from model training, service operation, moderation, analytics, personalisation, safety classifiers and disclosure to vendors.
+4. Distinguish company statements from independent verification. A statement that a company does not sell personal information under its policy is not proof about the scope or legal effect of a later bankruptcy transaction.
+5. Date-stamp policy versions. A 2025 help article, a July 2026 update and a 2026 training-data disclosure may describe different processing periods or purposes.
+6. Attribute litigation allegations to the claimant or regulator; do not convert allegations into established facts.
+7. Financial explanations should be grounded in bankruptcy schedules, declarations and court filings where possible. Media-reported figures should be labelled as reported.
+8. Describe the company's decline as a multi-factor sequence, not a single-cause story. Separate technical leadership changes, business-model economics, litigation/regulatory exposure, product decisions, and bankruptcy outcomes.
+
+Important limitation: the current public-facing privacy-policy page surfaced in this research provides a short summary rather than the complete operative policy text. The dossier therefore labels detailed categories as disclosed, inferred from the service, or unresolved, and does not claim an exhaustive inventory.

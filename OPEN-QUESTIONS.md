@@ -259,3 +259,34 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Keep the separate $20m Disney asset transaction distinct from the platform bid.
 
 Detailed work plans: [STATE-OBJECTION-ANALYSIS.md](STATE-OBJECTION-ANALYSIS.md), [NOTICE-AND-SERVICE-AUDIT.md](NOTICE-AND-SERVICE-AUDIT.md), and [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md).
+
+
+## Further document retrieval and hearing tasks — 3 December 2026
+
+### Ombudsman
+- [ ] Retrieve Docket 293 and determine exactly which deadline it seeks to extend.
+- [ ] Retrieve any order disposing of Docket 293.
+- [ ] Establish whether the CPO report was filed under seal, served on authorised parties or publicly redacted.
+- [ ] Compare the report's recommendations with the proposed platform and Disney sale orders.
+
+### Party positions
+- [ ] Read Docket 202 and Docket 232 in full and record the U.S. Trustee's separate objections.
+- [ ] Read Google's Docket 254 limited objection and identify contract/cure/assignment issues.
+- [ ] Read Docket 285 and Exhibit A; do not rely solely on secondary descriptions.
+- [ ] Read Docket 294 and map the debtor's response to each objection.
+- [ ] Obtain Dockets 295–296 if public redacted versions become available.
+- [ ] Review any hearing transcript for the court's treatment of each party's position.
+
+### Transaction documents and sale orders
+- [ ] Retrieve Docket 286 and Exhibit A.
+- [ ] Retrieve the executed platform purchase agreement and all schedules/amendments.
+- [ ] Retrieve the Disney agreement and schedules/amendments.
+- [ ] Review transition services agreement, assumed-contract schedules and cure amounts.
+- [ ] Compare proposed sale orders with entered orders and record exact conditions.
+- [ ] Check for appeal, stay, reconsideration or a revised closing date.
+
+### Hearing and closing
+- [ ] Monitor the 7–8 December sale hearing and later docket entries.
+- [ ] Record whether the court approves, denies, continues or takes matters under advisement.
+- [ ] Do not mark either transaction closed until reliable closing evidence appears.
+- [ ] Verify post-closing privacy notices, data exclusions, deletion/segregation and independent compliance evidence.

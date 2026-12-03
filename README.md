@@ -85,3 +85,13 @@ Submit a correction or source suggestion through a GitHub issue or pull request.
 - [Objections and party positions: procedural comparison](OBJECTIONS-AND-PARTY-POSITIONS.md)
 - [Purchase agreement and sale order: document review checklist](PURCHASE-AGREEMENT-AND-SALE-ORDER-CHECKLIST.md)
 - [Sale hearing and post-hearing tracker](SALE-HEARING-AND-POST-HEARING-TRACKER.md)
+
+## Elarumi feature documentary — Behind the Characters
+
+The investigation is also being developed into a 60–90-minute hybrid documentary. The documentary materials are separate editorial working documents and preserve the 3 December 2026 research cutoff; later case developments must be added as dated updates.
+
+- [Documentary master timeline](DOCUMENTARY-MASTER-TIMELINE.md) — chronology, act structure, evidence status and update rules.
+- [Documentary evidence ledger](DOCUMENTARY-EVIDENCE-LEDGER.md) — claim-level source register, safe narration wording, unresolved verification and production safeguards.
+
+The documentary does not treat allegations as findings, company representations as independent audits, auction selection as court approval, or an anticipated closing date as a completed transaction. Private conversations and identifying details about minors are excluded.
+

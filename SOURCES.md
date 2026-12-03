@@ -162,3 +162,14 @@ Docket 293's index entry confirms a 2 December Motion to Extend filed by Lucy L.
 - **TechCrunch — Just 5 years in, interactive chatbot platform Character.AI files for bankruptcy (13 October 2026).** https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/ — overview of founding, funding, product evolution, Google deal, lawsuits, safety changes and Chapter 11.
 - **TechCrunch — Character.AI’s plan to auction off users’ private chats challenged by state AGs (25 November 2026).** https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/ — secondary account of state objections and claimed data scope. Attribute the account figures and allegations to the states.
 - **Reuters — Character.AI to sell app and ongoing business for $24.7 million cash (2 December 2026).** https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/ — reported cash component; distinguish from company's description of more than $32 million in cash and other valuable consideration.
+
+
+## Additional sources added — 3 December 2026
+
+- California Attorney General, **Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns** (24 November 2026): https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns — coalition's stated figures and objections; attribute as allegations/arguments, not findings.
+- Character.AI, **Update: Privacy Policy and Regional Privacy Disclosures** (effective 1 July 2026): https://support.character.ai/hc/en-us/articles/52413773269019-Update-Privacy-Policy-and-Regional-Privacy-Disclosures — company summary of initial-model-training disclosures, UK/EEA rights, opt-out, age assurance and international transfers.
+- Character.AI, **Training Data Documentation** (11 March 2026): https://support.character.ai/hc/en-us/articles/47703013822875-Training-Data-Documentation — company disclosure of model-development source categories.
+- Character.AI, **Privacy Policy summary** (29 October 2025): https://support.character.ai/hc/en-us/articles/39030432883099-Privacy-Policy — account and interaction data summary.
+- Character.AI, **Training settings FAQ** (30 October 2025): https://support.character.ai/hc/en-us/articles/42788047758747-How-do-I-manage-update-my-model-training-settings — UK/EEA opt-out summary.
+- PPC Land, **Character.ai faces a privacy ombudsman before its users' data can be sold** (17 November 2026): https://ppc.land/character-ai-faces-a-privacy-ombudsman-before-its-users-data-can-be-sold/ — secondary account of Docket 181 and statutory ombudsman process.
+- Official bankruptcy case portal: https://cases.stretto.com/chartech/ — primary docket access.

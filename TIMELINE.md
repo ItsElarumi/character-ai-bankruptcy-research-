@@ -63,3 +63,16 @@ When adding a later event, include the docket number, filing/entry date, documen
 - **Auction result:** No winning-bidder or cancellation notice found through Docket 283; occurrence and outcome unverified.
 - **Debtor sale replies:** Reported due 2 December at 11:59 p.m. ET; no such reply identified in the docket snapshot reviewed.
 - **States' deposition:** Scheduled under Docket 273 for 2 December noon ET; testimony not verified.
+
+
+## 2–3 December 2026 — auction result and sale replies
+
+- **2 December — auction completed:** Character Technologies announced that Smirks and Pangs was selected as successful bidder for the consumer platform for more than $32 million in cash and other consideration; Disney was selected for specified assets and a perpetual non-exclusive IP licence for $20 million; Immersive Holdings was named backup bidder for the platform assets.
+- **2 December — Docket 286:** Debtor filed an exhibit titled “Notice of Winning Bidder and Back-Up Bidder.” The underlying exhibit was not downloaded in this update.
+- **2 December — Docket 294:** Character Technologies filed its Omnibus Reply in Support of the Sale Motion and related assumption/assignment relief, with two exhibits.
+- **2 December — Docket 295:** Disney filed a sealed Omnibus Reply in Support of the Disney Transaction and proposed free-and-clear order; Docket 296 is a sealed supporting declaration with four exhibits.
+- **2 December — Docket 293:** Consumer Privacy Ombudsman filed a motion to extend; requested relief, grounds and disposition not verified.
+- **2 December — Docket 291:** Creditors' committee filed a redacted final discovery-dispute letter with six exhibits.
+- **2 December — Docket 289:** Character Technologies noticed a Zoom discovery hearing for 3 December at 11:00 a.m. ET concerning Dockets 274 and 280.
+- **7–8 December:** Sale hearing remains scheduled. Both transactions remain subject to court approval and closing conditions; no final sale order or closing verified.
+- **31 December (anticipated):** Character Technologies' public announcement says it anticipates closing on or about this date; this is an expectation, not a confirmed closing.

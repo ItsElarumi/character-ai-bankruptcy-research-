@@ -108,3 +108,11 @@ Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-in
 - Added people-and-organisations register and an About This Investigation page documenting independence and editorial standards.
 - Added the California Attorney General's 24 November 2026 public statement concerning the 42-AG coalition's objections. Its account figures and data-scope assertions are attributed to the coalition and are not described as judicial findings.
 - Clarified that the $10 million Smirks and Pangs stalking-horse figure was not the final auction result; the company later described more than $32 million in cash and other valuable consideration, while Reuters reported a $24.7 million cash component.
+
+
+## 3 December 2026 — auction result and procedural snapshot correction
+
+- Updated the repository's procedural position to reflect Character.AI's 2 December announcement that the Section 363 auction concluded and selected Smirks and Pangs for the consumer platform, Disney for specified assets, and Immersive Holdings as platform backup bidder.
+- Clarified that the announced winning bids remain subject to court approval and customary closing conditions; the company anticipated closing around 31 December. Auction selection is not court approval or closing.
+- Added the 3 December PPC Land report on the creditors' committee's public objection to the Disney transaction, following a sealed filing at Docket 249. The committee's valuation, releases and process arguments are attributed as arguments, not court findings.
+- Created dedicated live case, financial, data-transfer, litigation/regulatory, safety/moderation, user/creator, corporate transaction and post-sale monitoring workstreams.

@@ -230,3 +230,22 @@ Docket 293's index entry confirms a 2 December Motion to Extend filed by Lucy L.
     Secondary legal analysis of the privacy-policy ambiguity and ombudsman appointment. It is not the ombudsman's report or a court opinion.
 
 See [STATE-OBJECTION-ANALYSIS.md](STATE-OBJECTION-ANALYSIS.md), [NOTICE-AND-SERVICE-AUDIT.md](NOTICE-AND-SERVICE-AUDIT.md), and [BID-CONSIDERATION-RECONCILIATION.md](BID-CONSIDERATION-RECONCILIATION.md) for the corresponding research assessments.
+
+
+## Additional procedural and official sources — 3 December 2026
+
+19. **North Carolina Department of Justice — Character.AI bankruptcy and children's data (30 November 2026).**  
+    https://ncdoj.gov/attorney-general-jeff-jackson-takes-action-to-protect-kids-data-in-character-ai-bankruptcy/  
+    Official state statement describing the coalition's position and its account/minor-account figures. Attribute these as state assertions, not an independent audit or judicial findings.
+
+20. **Pennsylvania Office of Attorney General — Consumer Privacy Ombudsman appointment (20 November 2026).**  
+    https://www.attorneygeneral.gov/taking-action/keeping-kids-safe-attorney-general-sunday-ensures-watchdog-will-monitor-childrens-data-during-ongoing-character-ai-bankruptcy/  
+    Official statement describing the ombudsman's intended review. It does not substitute for the CPO's report.
+
+21. **PPC Land — CPO appointment and report timetable.**  
+    https://ppc.land/character-ai-faces-a-privacy-ombudsman-before-its-users-data-can-be-sold/  
+    Secondary analysis of Dockets 181–182 and the original timetable. The operative deadline must be recalculated against Docket 269 and checked against Docket 293 and any order.
+
+22. **DataPacts — Character.AI bankruptcy case tracker.**  
+    https://datapacts.com/cases/character-ai/  
+    Secondary docket and transaction tracker. Use as a discovery aid only; verify all entries against filed documents and signed orders.

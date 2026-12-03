@@ -173,3 +173,11 @@ Docket 293's index entry confirms a 2 December Motion to Extend filed by Lucy L.
 - Character.AI, **Training settings FAQ** (30 October 2025): https://support.character.ai/hc/en-us/articles/42788047758747-How-do-I-manage-update-my-model-training-settings — UK/EEA opt-out summary.
 - PPC Land, **Character.ai faces a privacy ombudsman before its users' data can be sold** (17 November 2026): https://ppc.land/character-ai-faces-a-privacy-ombudsman-before-its-users-data-can-be-sold/ — secondary account of Docket 181 and statutory ombudsman process.
 - Official bankruptcy case portal: https://cases.stretto.com/chartech/ — primary docket access.
+
+
+## Auction result and 3 December 2026 creditor objection
+
+- Character.AI, **Character.ai Announces Successful Completion of Section 363 Sales Auction** (2 December 2026): https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/ — primary company announcement identifying Smirks and Pangs as platform winning bidder, Disney as bidder for specified assets, Immersive Holdings as backup, company representation about user information and under-18 account exclusion, and pending court approval/closing.
+- PPC Land, **Disney's $20m Character.ai deal faces objection from the company's creditors** (3 December 2026): https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-the-companys-creditors/ — secondary reporting on the public version of the Official Committee of Unsecured Creditors' objection, Docket 249; verify all details against the filed objection and attachments.
+- PPC Land, **Character.ai faces 35 states' data questions on December 2, not November 30** (1 December 2026): https://ppc.land/character-ai-faces-35-states-data-questions-on-december-2-not-november-30/ — secondary reporting on amended Rule 30(b)(6) deposition notice, Docket 273; the notice lists topics, not testimony answers.
+- Character.AI, **Chapter 11 Update and Transaction Notice** (5 November 2026): https://blog.character.ai/chapter-11-update-and-transaction-notice/ — primary transaction notice and sale process description.

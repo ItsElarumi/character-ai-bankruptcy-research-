@@ -95,3 +95,14 @@ When adding a later event, include the docket number, filing/entry date, documen
 - **3 December, 10:00 a.m. ET / 15:00 GMT:** Colin M. Adams deposition scheduled under Docket 261; occurrence and testimony not verified.
 - **3 December, 11:00 a.m. ET / 16:00 GMT:** Discovery hearing scheduled under Docket 289; outcome not verified.
 - **7–8 December:** Sale hearing scheduled; no final sale approval or closing verified.
+
+
+## 3 December 2026 — live recheck at 10:34 GMT
+
+- **Docket 297:** Latest numbered filing visible in the opened docket list; certificate of mailing filed by the creditors' committee, related to Dockets 291 and 292.
+- **Docket 293:** Lucy L. Thomson's Motion to Extend remains unreviewed; filing link did not expose the motion text and no granting order was identified.
+- **15:00 GMT:** Colin M. Adams deposition scheduled under Docket 261; not yet held at the time of this check.
+- **16:00 GMT:** Virtual discovery hearing scheduled under Docket 289; not yet held at the time of this check.
+- **17:00 GMT:** Supplemental declarations deadline under the schedule described by ElevenFlo; not yet reached at the time of this check.
+- **Docket page caution:** It displays 1–25 of 305 entries and a “Docket 305” navigation tab, but the newest numbered filing visible is Docket 297. Do not infer a Docket 305 filing from the entry count or tab label.
+- **7–8 December, 14:30 GMT:** Sale hearing scheduled; no final approval or closing verified.

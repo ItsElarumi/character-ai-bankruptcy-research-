@@ -106,3 +106,16 @@ For every resolved question, record the document title, docket number, filing da
 - [ ] Check for a post-auction notice naming winning bidder(s), cancellation/adjournment notice, or evidence no competing bids qualified.
 - [ ] Verify whether the states' 2 December deposition occurred and obtain a transcript or subsequent public summary.
 - [ ] Obtain the underlying Docket 265 order PDF and verify its precise relief and bid protections.
+
+
+## Post-auction verification tasks — 3 December
+
+- [ ] Retrieve and analyse Docket 294 and both exhibits; map the debtor's responses to each objection (states, U.S. Trustee, committee, Google and other parties).
+- [ ] Obtain the filed Docket 286 winning-bidder notice and compare it against the company's press announcement and executed purchase agreements.
+- [ ] Obtain Docket 293 and check whether the court grants the ombudsman's requested extension; verify the new report deadline and any redacted report.
+- [ ] Attend/read the result of the Docket 289 Zoom discovery hearing scheduled 3 December at 11:00 a.m. ET; determine the dispute and any production/deposition orders.
+- [ ] Obtain public versions or summaries of Dockets 295–296 if unsealed; otherwise preserve their sealed status and do not speculate about their arguments.
+- [ ] Review Docket 291's redacted committee discovery letter and exhibits; track any ruling on the underlying discovery dispute.
+- [ ] Test the under-18 data exclusion against the UK parent's Docket 281 letter: what age/identity signals are used, how accounts are classified, and how mixed/parental data, derived datasets, model training and chat records are treated.
+- [ ] Obtain and compare the final sale order(s) and schedules at the 7–8 December hearing; check for privacy carve-outs, regulatory enforcement rights, deletion/opt-out obligations, notice, and treatment of trained models.
+- [ ] Verify actual closing; do not treat the anticipated 31 December date as completion.

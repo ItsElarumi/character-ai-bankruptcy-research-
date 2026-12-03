@@ -80,3 +80,8 @@ The opened docket listing's newest visible numbered filing is Docket 297. Its â€
 ---
 
 > **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, or any of their associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
+
+
+## Research expansion â€” 3 December 2026
+
+Added dedicated policy-history, claim/evidence, data-lifecycle, people/organisations and independence-methodology resources. These documents explicitly separate company statements, regulator allegations, reporting and court findings.

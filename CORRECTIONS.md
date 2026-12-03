@@ -98,3 +98,13 @@ Docket 293 is confirmed as a 2 December Motion to Extend filed by Consumer Priva
 At the 10:34 GMT check on 3 December, the Colin Adams deposition (15:00 GMT), Docket 289 discovery hearing (16:00 GMT), and supplemental declaration deadline (17:00 GMT) were still upcoming. No outcome is asserted.
 
 Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis).
+
+
+## 3 December 2026 — Expanded scope and evidentiary controls
+
+- Added a dedicated policy-history and data-practices tracker, with explicit limits on what can be inferred from company summaries.
+- Added a claim-versus-evidence register to distinguish company statements, regulator allegations, secondary reporting and court findings.
+- Added a data-lifecycle map separating collection, service processing, model development, deletion and bankruptcy transfer.
+- Added people-and-organisations register and an About This Investigation page documenting independence and editorial standards.
+- Added the California Attorney General's 24 November 2026 public statement concerning the 42-AG coalition's objections. Its account figures and data-scope assertions are attributed to the coalition and are not described as judicial findings.
+- Clarified that the $10 million Smirks and Pangs stalking-horse figure was not the final auction result; the company later described more than $32 million in cash and other valuable consideration, while Reuters reported a $24.7 million cash component.

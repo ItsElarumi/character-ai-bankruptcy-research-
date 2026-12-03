@@ -240,3 +240,45 @@ The latest docket index now lists entries through Docket 283. The following dist
 The docket index is a secondary interface to the case docket; Stretto is the claims agent's case website and PACER/ECF is the court's filing system. The Stretto site could not be opened through the web viewer during this check. The source citations below link to the docket index and the independent status tracker. The exact Docket 265 entry title is visible in the docket listing, but the underlying PDF was not downloaded in this update.
 
 Sources checked 2 December 2026: [ElevenFlo docket entries](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [DataPacts case status and schedule](https://datapacts.com/cases/character-ai/); [Character Technologies' original transaction notice and Stretto reference](https://blog.character.ai/chapter-11-update-and-transaction-notice/).
+
+
+## Major update — auction completed and replies filed (3 December 2026)
+
+### Auction result — announced 2 December
+
+Character Technologies announced on 2 December that its Section 363 auction had concluded. The company identified:
+
+- **Smirks and Pangs Acquisition LLC** as successful bidder for the Character.ai consumer platform, including the brand, website, mobile applications, AI models and certain other company assets, for **more than $32 million in cash and other valuable consideration**.
+- **Disney Worldwide Services, Inc.** as successful bidder for certain company assets, including a non-exclusive, perpetual licence to specified intellectual property and certain claims, for **$20 million**.
+- **Immersive Holdings LLC** as backup bidder for the platform assets if the Smirks and Pangs transaction does not close.
+
+The company says user information transfers with the platform so users can continue accessing accounts, characters and chat histories. It also says no accounts of users under 18, or associated data, will transfer to Smirks and Pangs under the transaction terms. These are the debtor's public representations about the transaction; they are not yet findings in an entered sale order. The UK parent's Docket 281 letter, filed 2 December, raises a directly relevant question about how the claimed exclusion of under-18 accounts will be identified and implemented for non-US users and data connected to minors. The letter's allegations are not judicial findings.
+
+**Neither transaction is closed or finally approved.** The company's announcement says both remain subject to customary closing conditions, including court approval. The sale hearing is scheduled for 7–8 December 2026. The company anticipates closing on or about 31 December 2026.
+
+### Replies filed — 2 December
+
+The docket index confirms:
+
+- **Docket 294:** Character Technologies filed its Omnibus Reply in Support of its Motion for Sale Approval, assumption of the transition services agreement, and assumption/assignment of contracts. The filing lists Dockets 15, 106, 167, 168, 176, 193, 194, 195, 212, 219, 224, 232, 249 and 254 as related matters, and includes two exhibits. This is the debtor's substantive omnibus reply to sale objections; it is distinct from Docket 280, which responded to the committee's discovery dispute.
+- **Docket 295:** Disney filed a sealed Omnibus Reply in Support of the Disney Transaction and proposed free-and-clear order, with one exhibit.
+- **Docket 296:** A sealed declaration by Justin Warbrooke on behalf of Disney was filed in support of Docket 295, with four exhibits.
+
+The public docket index establishes that these filings were made on 2 December, but the text of Docket 294 and sealed materials 295–296 were not retrieved in this update. Do not attribute specific arguments to them until the actual public filing is reviewed.
+
+### Additional privacy and discovery developments
+
+- **Docket 293:** The Consumer Privacy Ombudsman filed a motion to extend. The docket title alone does not establish the requested extension, reason, or a new report deadline. This is a motion, not proof the court granted an extension or that the report was filed.
+- **Docket 291:** The creditors' committee filed a redacted final letter regarding the discovery dispute, with six exhibits.
+- **Docket 289:** Character Technologies noticed a Zoom discovery hearing concerning Dockets 274 and 280 for 3 December 2026 at 11:00 a.m. ET.
+- **Docket 290:** Character Technologies served its first interrogatories and requests for production on the NAAG Client States.
+- **Docket 286:** The debtor filed an exhibit titled “Notice of Winning Bidder and Back-Up Bidder.” The docket index confirms the filing; the company announcement identifies the winning and backup bidders and consideration. The underlying exhibit itself was not downloaded for this update.
+- **Docket 281:** PPC Land's 3 December report describes the individual response as a UK parent's letter concerning their 15-year-old son's chats. It raises UK/EU data-rights questions and the practical scope of the company's stated under-18 exclusion. The account and allegations in that letter are the parent's statements, not findings after trial.
+
+### What is and is not established
+
+Established by the debtor's public announcement and docket index: the auction was completed; the company announced successful bidders and consideration; the docket contains a formal winning-bidder/back-up-bidder notice; the debtor's omnibus sale reply and Disney's reply were filed on 2 December; the privacy ombudsman sought an extension; and a discovery hearing was noticed for 3 December.
+
+Not established yet: final court approval, the precise terms and conditions of the winning bids as reflected in the filed notice and purchase agreements, whether the ombudsman's extension was granted, the contents of the sealed Disney reply/declaration, the court's ruling on the discovery dispute, and the final implementation of the under-18 data exclusion and other privacy protections.
+
+Sources checked 3 December 2026: [Character.ai auction announcement (2 December)](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [ElevenFlo docket, entries 286 and 289–297](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [PPC Land report on the UK parent's Docket 281 letter (3 December)](https://ppc.land/uk-parent-asks-character-ai-judge-to-protect-15-year-old-sons-chats-in-sale/); [ElevenFlo case analysis and sale schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis).

@@ -116,3 +116,13 @@ Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-in
 - Clarified that the announced winning bids remain subject to court approval and customary closing conditions; the company anticipated closing around 31 December. Auction selection is not court approval or closing.
 - Added the 3 December PPC Land report on the creditors' committee's public objection to the Disney transaction, following a sealed filing at Docket 249. The committee's valuation, releases and process arguments are attributed as arguments, not court findings.
 - Created dedicated live case, financial, data-transfer, litigation/regulatory, safety/moderation, user/creator, corporate transaction and post-sale monitoring workstreams.
+
+
+## 3 December 2026 — primary docket review added
+
+- Added [PRIMARY-DOCUMENT-REVIEW.md](PRIMARY-DOCUMENT-REVIEW.md), documenting Dkts. 249, 285, 286, 293–296 and 279, with explicit limits on what could be read from public docket indexes.
+- Clarified that Dkt. 293 is a Motion to Extend filed by the consumer privacy ombudsman on 2 December; the exact relief and disposition are not verified. No assumption is made about the report's status.
+- Clarified that Dkt. 285 is the redacted final committee objection related to sealed Dkt. 249. Its full text and exhibit require direct retrieval before detailed substantive attribution.
+- Added the Dkt. 279 service-affidavit issue as a question for further verification. Reported counts are email attempts, not a count of unique users or confirmed deliveries.
+- Added Dkt. 286 winning-bidder notice, Dkt. 294 debtor omnibus reply and sealed Disney filings Dkts. 295–296 to the live docket tracker.
+- Explicitly separated party arguments, secondary reporting, docket metadata and judicial findings.

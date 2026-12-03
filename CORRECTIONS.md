@@ -87,3 +87,14 @@ Sources: [Company auction announcement](https://blog.character.ai/character-ai-a
 - Docket 293's title does not reveal what extension is sought or whether it is granted. No new report deadline is stated until the motion and any order are examined.
 
 Sources: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [Reuters](https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/).
+
+
+## 3 December 2026 — docket count versus docket number; Docket 293 status
+
+The opened ElevenFlo docket page displays “1–25 of 305 entries” and a “Docket 305” navigation tab, but the newest numbered filing visible in the listing is Docket 297. The number 305 must not be described as the latest docket number or as a filed Docket 305 without an actual entry.
+
+Docket 293 is confirmed as a 2 December Motion to Extend filed by Consumer Privacy Ombudsman Lucy L. Thomson. The filing text was not accessible from the filing-access page and no order granting it was located. Do not state what deadline it concerns or that the report deadline has been extended until the motion and any order are examined.
+
+At the 10:34 GMT check on 3 December, the Colin Adams deposition (15:00 GMT), Docket 289 discovery hearing (16:00 GMT), and supplemental declaration deadline (17:00 GMT) were still upcoming. No outcome is asserted.
+
+Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis).

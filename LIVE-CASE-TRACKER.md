@@ -67,3 +67,20 @@ PPC Land reports that the Official Committee of Unsecured Creditors filed a publ
 ---
 
 > **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, Smirks and Pangs Acquisition LLC, Immersive Holdings LLC, or any associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
+
+
+## Additional docket developments — verified 3 December 2026
+
+The public docket index now lists entries through Docket 297:
+- **Dkt. 285 (2 Dec):** redacted final version of the Official Committee of Unsecured Creditors' sale objection, originally filed under seal as Dkt. 249 on 25 Nov; includes Exhibit A.
+- **Dkt. 286 (2 Dec):** debtor's notice of winning bidder and backup bidder, with Exhibit A.
+- **Dkt. 293 (2 Dec):** Consumer Privacy Ombudsman's Motion to Extend, filed by Lucy Thomson. The docket index confirms the motion exists but does not show the requested relief or disposition. Do not infer the report's status or extension terms until the motion and any order are obtained.
+- **Dkt. 294 (2 Dec):** debtor's omnibus reply in support of sale, responding to numerous objections including Dkts. 219, 232, 249 and 254.
+- **Dkts. 295–296 (2–3 Dec):** Disney omnibus reply and supporting declaration, both listed as sealed.
+- **Dkt. 297 (3 Dec):** committee certificate of mailing related to Dkts. 291–292.
+
+The docket index is available at [ElevenFlo](https://elevenflo.com/cases/character-technologies-inc-20283/docket); the official case portal is [Stretto](https://cases.stretto.com/chartech/). The latest public docket index snapshot reviewed for this update showed entries through Dkt. 297. It does not provide the full text of every filing.
+
+**Notice-service issue:** Dkt. 279 is a Stretto affidavit of service. PPC Land reports 37,983,092 initial email attempts from 5–30 November and approximately 1.7 million retry attempts; the notice stated an 18 November objection deadline. This is a count of email attempts, not verified unique recipients or successful deliveries. The public recipient list is withheld. Review the affidavit and notice exhibit before drawing legal conclusions. [PPC Land report](https://ppc.land/character-ai-sent-38-million-sale-emails-some-after-the-objection-deadline/).
+
+See [PRIMARY-DOCUMENT-REVIEW.md](PRIMARY-DOCUMENT-REVIEW.md) for the document-by-document evidence assessment and access limitations.

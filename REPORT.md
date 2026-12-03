@@ -282,3 +282,41 @@ Established by the debtor's public announcement and docket index: the auction wa
 Not established yet: final court approval, the precise terms and conditions of the winning bids as reflected in the filed notice and purchase agreements, whether the ombudsman's extension was granted, the contents of the sealed Disney reply/declaration, the court's ruling on the discovery dispute, and the final implementation of the under-18 data exclusion and other privacy protections.
 
 Sources checked 3 December 2026: [Character.ai auction announcement (2 December)](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [ElevenFlo docket, entries 286 and 289–297](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [PPC Land report on the UK parent's Docket 281 letter (3 December)](https://ppc.land/uk-parent-asks-character-ai-judge-to-protect-15-year-old-sons-chats-in-sale/); [ElevenFlo case analysis and sale schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis).
+
+
+## 3 December 2026 — docket verification and hearing-day status
+
+### Docket snapshot
+
+The ElevenFlo docket interface now reports 305 total entries, while its newest visible entries are Dockets 297 and 296. The docket listing reviewed on 3 December shows:
+
+- **Docket 297 (3 December):** Certificate of mailing by the Official Committee of Unsecured Creditors, relating to Dockets 291 and 292.
+- **Docket 296 (3 December):** Sealed declaration of Justin Warbrooke on behalf of Disney in support of Disney's Docket 295 omnibus reply; four exhibits. The earlier note that Docket 296 was filed on 2 December is corrected: the current docket listing dates it 3 December.
+- **Docket 295 (2 December):** Sealed Disney omnibus reply in support of the Disney transaction and proposed section 363 free-and-clear order, with one exhibit.
+- **Docket 294 (2 December):** Character Technologies' omnibus reply in support of its sale motion and related assumption/assignment relief, with two exhibits. The docket index confirms the filing and related objections but does not expose the arguments; the filing itself was not accessible through the public docket viewer during this check.
+- **Docket 293 (2 December):** Consumer Privacy Ombudsman's motion to extend, filed by Lucy Thomson. The docket index does not specify what is being extended or the reasons, and no order granting it was located. Do not state a revised report deadline until the motion and any order are reviewed.
+- **Docket 292 (2 December):** Creditors' committee motion seeking authority to file its discovery-dispute letter under seal; hearing listed for 7 December.
+- **Docket 291 (2 December):** Redacted final letter regarding discovery dispute, related to sealed Docket 274, with six exhibits.
+- **Docket 290 (2 December):** Debtor served first interrogatories and requests for production on the NAAG Client States. This shows the debtor is also seeking discovery from the states; it does not reveal their answers.
+- **Docket 289 (2 December):** Notice of Zoom discovery hearing concerning Dockets 274 and 280, scheduled for **3 December at 11:00 a.m. Eastern Time (16:00 GMT in the UK)**. As of this check, the hearing time had not yet arrived, so no outcome is asserted.
+- **Docket 287 (2 December):** Committee motion seeking authority to file its sale objection under seal; hearing listed for 7 December.
+- **Docket 286 (2 December):** Debtor's exhibit titled “Notice of Winning Bidder and Back-Up Bidder.”
+- **Docket 285 (2 December):** Redacted final version of the Official Committee of Unsecured Creditors' objection to the debtor's sale motion. This is an active creditor challenge to approval of the sale, notwithstanding the auction result.
+
+### Auction price — distinguish cash from total consideration
+
+Character Technologies' 2 December announcement describes Smirks and Pangs' winning platform bid as **more than $32 million in cash and other valuable consideration**. Reuters reports **$24.7 million in cash**, and ElevenFlo's case page likewise describes the auction win at $24.7 million. These descriptions are not necessarily inconsistent: the company announcement gives a combined cash-and-other-consideration figure, while Reuters and ElevenFlo state the cash component. Until the purchase agreement and Docket 286 exhibit are reviewed, describe the amount with both qualifiers and do not call $32 million the cash price.
+
+The company announced Disney's successful bid for specified assets, including a non-exclusive perpetual licence to certain IP and certain claims, for $20 million. Immersive Holdings LLC was named backup bidder for the platform assets. Both transactions remain subject to court approval and closing conditions; neither is a completed transfer.
+
+### Today's scheduled proceedings
+
+- The debtor's notice (Docket 261) schedules Colin M. Adams' deposition, individually and as the debtor's Rule 30(b)(6) witness, for 3 December at 10:00 a.m. ET (15:00 GMT).
+- The discovery hearing (Docket 289) is scheduled for 3 December at 11:00 a.m. ET (16:00 GMT), concerning the committee's Docket 274 letter and the debtor's Docket 280 response.
+- These are scheduled events, not proof they occurred. Check for transcripts, minutes, orders or later docket notices after the scheduled times.
+
+### Important evidentiary limits
+
+The public docket titles establish filing dates and identities, not the substance of documents that have not been retrieved. Docket 294's arguments, Docket 293's requested extension and grounds, the sealed Disney filings, and the discovery dispute's merits remain unverified. The company's under-18 exclusion statement remains a company representation that must be tested against the purchase agreement, proposed sale order, privacy ombudsman's work, and implementation. The sale hearing remains scheduled for 7–8 December 2026; final court approval and closing have not been verified.
+
+Sources checked 3 December 2026: [ElevenFlo docket entries 285–297](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo case overview and auction summary](https://elevenflo.com/cases/character-technologies-inc-20283); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [Reuters on $24.7 million cash price](https://www.reuters.com/legal/litigation/characterai-to-sell-app-ongoing-business-247-million-cash-2026-12-02/).

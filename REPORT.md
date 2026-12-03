@@ -1,4 +1,6 @@
-# Character.AI Chapter 11: Transaction Notice, Sale Process and User-Privacy Questions
+# Character.AI: Chapter 11, Platform History and User-Privacy Questions
+
+> **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, or any of their associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.
 
 **Research snapshot:** 2 December 2026  
 **Debtor named in notice:** Character Technologies, Inc.  
@@ -6,6 +8,10 @@
 **Court:** United States Bankruptcy Court for the District of Delaware
 
 > **Scope and caution:** This report analyses the 5 November 2026 Character.AI transaction notice supplied as the starting primary source for this project. It is a research briefing, not legal advice. It does not claim to have independently reviewed every filing on the live docket. Confirm current status through the official case portal before relying on any procedural statement.
+
+## Related platform dossier
+
+For the wider history of the service—including its purpose, founders, operator, product design, data collection, training practices, safety changes, legal controversies, Google transaction, financial pressures and decline—see [Platform history, ownership, data practices and decline](PLATFORM-DOSSIER.md).
 
 ## Executive summary
 
@@ -347,3 +353,8 @@ No outcome, testimony, transcript or order from these events is asserted in this
 The current company announcement and the debtor's Docket 269 schedule state that the sale hearing is set for **7–8 December 2026 at 9:30 a.m. ET (14:30 GMT)**. The earlier dates of 3–4 December are superseded. The transactions remain subject to court approval and closing conditions; no final sale order or closing is established by this docket recheck.
 
 Sources checked 3 December 2026: [ElevenFlo live docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [ElevenFlo case analysis and schedule](https://elevenflo.com/cases/character-technologies-inc-20283/analysis); [Character.ai auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/).
+
+
+---
+
+> **INDEPENDENCE DISCLAIMER:** Elarumi and this research project are independent and are not affiliated with, endorsed by, sponsored by, or acting on behalf of Character.AI, Character Technologies, Inc., Google, Disney, or any of their associated companies, platforms, products, or services. All names and trademarks belong to their respective owners. This is independent research, not legal advice.

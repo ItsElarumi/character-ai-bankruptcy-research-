@@ -63,3 +63,16 @@ The latest docket index lists Docket 280 as Character Technologies' letter respo
 The Docket 265 entry title expressly confirms an order authorising designation of Smirks and Pangs as additional stalking-horse purchaser and granting related relief. This corrects the earlier uncertainty about whether the designation order existed. It does not establish final sale approval or auction victory. No auction-results or cancellation notice was found through Docket 283.
 
 Source: [ElevenFlo docket](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [DataPacts tracker](https://datapacts.com/cases/character-ai/).
+
+
+## 3 December 2026 — auction result and Docket 294 correction
+
+The earlier status saying the 1 December auction result was unverified is superseded. Character Technologies announced on 2 December that the auction was completed and identified Smirks and Pangs as successful bidder for the consumer platform (more than $32 million in cash and other valuable consideration), Disney as successful bidder for specified assets ($20 million), and Immersive Holdings as backup bidder for the platform assets. The docket index lists Docket 286 as the Notice of Winning Bidder and Back-Up Bidder.
+
+The earlier status saying the debtor's sale reply had not been identified is also superseded. Docket 294 is the debtor's Omnibus Reply in Support of the Sale Motion, filed 2 December. Docket 295 is Disney's sealed omnibus reply; Docket 296 is a sealed supporting declaration. Docket 293 is the privacy ombudsman's motion to extend, not an ombudsman report and not evidence the extension was granted.
+
+The company's announcement states that no accounts of users under 18, or associated data, will transfer to Smirks and Pangs. This must be attributed to the company and checked against the actual sale documents and implementation. Docket 281, as described in a 3 December report, is a UK parent's letter raising concerns about a 15-year-old's chats and UK/EU data rights; it is an individual submission, not a judicial finding.
+
+Both transactions remain subject to court approval and closing conditions. The company anticipates closing on or about 31 December 2026; this is not a completed closing.
+
+Sources: [Company auction announcement](https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/); [docket entries](https://elevenflo.com/cases/character-technologies-inc-20283/docket); [PPC Land report on Docket 281](https://ppc.land/uk-parent-asks-character-ai-judge-to-protect-15-year-old-sons-chats-in-sale/).

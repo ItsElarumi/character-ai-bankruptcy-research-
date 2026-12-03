@@ -67,3 +67,8 @@ Character Technologies announced Smirks and Pangs as successful bidder for the c
 ### Docket check — 3 December
 
 The docket lists Docket 294 (debtor's omnibus sale reply), Docket 293 (privacy ombudsman's motion to extend), Docket 291 (committee's redacted final discovery-dispute letter), Docket 290 (debtor discovery requests to the states), and Docket 285 (committee's redacted final sale objection). The committee's opposition remains active. Colin Adams' deposition and a discovery hearing are scheduled for 3 December; their outcomes are not yet verified. For the platform price, distinguish Reuters/ElevenFlo's $24.7 million cash figure from the company's “over $32 million in cash and other valuable consideration” description. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).
+
+
+### Live check — 3 December, 10:34 GMT
+
+The opened docket listing's newest visible numbered filing is Docket 297. Its “305 entries” count and “Docket 305” navigation label should not be mistaken for a filed Docket 305. The privacy ombudsman's Docket 293 Motion to Extend is confirmed as filed, but its text and any ruling remain unavailable in this check. Colin Adams' deposition (15:00 GMT), the discovery hearing (16:00 GMT), and supplemental declarations deadline (17:00 GMT) were still upcoming at check time. The sale hearing remains 7–8 December. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).

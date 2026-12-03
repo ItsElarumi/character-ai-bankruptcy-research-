@@ -57,3 +57,8 @@ Specialist docket trackers report that Docket 265 approved Smirks and Pangs as a
 ### Docket update — 2 December
 
 The docket index now lists Docket 280, a Character Technologies letter responding to the creditors' committee's sealed discovery-dispute letter, and Docket 281, an individual response to the proposed sale notice. Neither is the debtor's reply to the states' sale objections. Docket 265's title confirms authorisation to designate Smirks and Pangs as additional stalking-horse purchaser, but the auction result and final sale remain unverified. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).
+
+
+### Auction completed — 2 December announcement
+
+Character Technologies announced Smirks and Pangs as successful bidder for the consumer platform for more than $32 million in cash and other consideration, Disney as successful bidder for specified assets for $20 million, and Immersive Holdings as backup bidder for the platform assets. The docket lists the debtor's omnibus sale reply at Docket 294 and Disney's sealed reply at Docket 295. The privacy ombudsman filed a motion to extend at Docket 293. The sales are **not yet court-approved or closed**; the hearing is set for 7–8 December. The company says no under-18 accounts or associated data will transfer to Smirks and Pangs; that is a company representation to test against the final order and implementation. See [POST-AUCTION-UPDATE.md](POST-AUCTION-UPDATE.md).
